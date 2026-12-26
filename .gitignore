@@ -34,6 +34,7 @@ deploy/campus/
 configure_tencent_recognition.cmd
 scripts/configure_tencent_recognition.ps1
 content/插图提示词.md
+配置Qwen绘图API.cmd
 
 # Campus smoke tests target a private network deployment
 tests/campus_smoke.py
