@@ -1,0 +1,39 @@
+.venv/
+node_modules/
+frontend/dist/
+data/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.cache/
+*.dpapi
+*.dpapi.tmp
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+
+# Course source material and generated delivery files
+ppt/
+final_review/
+deliverables/
+测试记录/
+AI交接文档.md
+食用植物知识库实施计划.md
+课程作品题目.txt
+content/课程卡片索引.md
+
+# Host-specific deployment configuration
+deploy/campus/
+
+# Local-only credential and image-generation utilities
+configure_tencent_recognition.cmd
+scripts/configure_tencent_recognition.ps1
+content/插图提示词.md
+
+# Campus smoke tests target a private network deployment
+tests/campus_smoke.py

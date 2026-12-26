@@ -1,0 +1,133 @@
+@media (max-width:780px), (pointer:coarse) and (max-width:960px) and (max-height:540px) {
+  .collection-page .page-title { margin: .5rem 0 1.15rem }
+  .collection-page .page-title h1 { font-size: 1.8rem; color: var(--forest) }
+  .collection-page .page-title p { margin-top: .4rem; font-size: .875rem; text-wrap: pretty }
+  .collection-page .page-title p span { display: none }
+
+  .collection-page .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1.12fr;
+    gap: 4px;
+    padding: 4px;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 14px;
+    background: #e8eee4;
+  }
+  .collection-page .tabs button {
+    gap: .38rem;
+    min-height: 44px;
+    padding: .45rem .18rem;
+    border: none;
+    border-radius: 10px;
+    color: #4f6655;
+    font-size: .9rem;
+  }
+  .collection-page .tabs button.active {
+    color: var(--forest);
+    background: var(--paper);
+    box-shadow: 0 1px 4px #193f301a;
+  }
+  .collection-page .tabs span {
+    min-width: 1.3rem;
+    padding: .08rem .3rem;
+    font-size: .75rem;
+    line-height: 1.45;
+    border-radius: 20px;
+  }
+  .collection-page .tabs .active span { color: white; background: var(--forest) }
+  .collection-page .empty {
+    padding: clamp(1rem, 5vh, 3rem) .75rem 1.5rem;
+    background: none;
+    border: none;
+    text-wrap: balance;
+  }
+  .collection-page .empty-icon {
+    width: clamp(94px, 18vh, 145px);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 0;
+    background: transparent var(--empty-art) center / contain no-repeat;
+    mask-image: radial-gradient(circle, #000 60%, transparent 72%);
+  }
+  .notebook-page { --empty-art: url('/images/holiday-watercolor/basil.webp') }
+  .favorites-page { --empty-art: url('/images/holiday-watercolor/ginkgo.webp') }
+  .gallery-page { --empty-art: url('/images/holiday-watercolor/kumquat.webp') }
+  .collection-page .empty-icon svg { display: none }
+  .collection-page .empty h3 { margin: 1.25rem 0 .5rem; font: 700 1.22rem/1.45 var(--serif) }
+  .collection-page .empty p { font-size: .9rem; max-width: 20rem; margin-inline: auto }
+  .collection-page .empty .btn { margin-top: 1.25rem; padding-inline: 1.5rem; min-height: 46px; border-radius: 12px }
+
+  .collection-page .obs-grid { gap: .75rem }
+  .collection-page .obs-card { border-radius: 15px }
+  .collection-page .obs-card > div { display: flex; flex-direction: column; min-width: 0; padding: .75rem }
+  .collection-page .obs-card h3 {
+    order: -1;
+    margin: 0;
+    font-size: 1.16rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .collection-page .obs-card .plant-meta { font-size: .75rem; margin-top: .25rem }
+  .collection-page .obs-card p { font-size: .875rem; margin-top: .35rem }
+  .gallery-page .obs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .gallery-page .obs-card > img { aspect-ratio: 1.15 }
+  .gallery-page .obs-card:only-child { grid-column: 1 / -1 }
+  .gallery-page .obs-card:only-child > img { aspect-ratio: 1.45; max-height: 330px }
+
+  .notebook-page .obs-grid { grid-template-columns: minmax(0, 1fr) }
+  .notebook-page .obs-item .obs-card {
+    display: grid;
+    grid-template-columns: clamp(80px, 24vw, 118px) minmax(0, 1fr);
+    align-items: center;
+    padding: .65rem;
+    gap: .8rem;
+  }
+  .notebook-page .obs-card > img { border-radius: 10px; aspect-ratio: 1 }
+  .notebook-page .obs-card > div { padding: 0 }
+  .notebook-page .obs-card h3 { padding-right: 2.125rem; -webkit-line-clamp: 1 }
+  .notebook-page .obs-card .plant-meta { justify-content: flex-start; column-gap: .6rem }
+  .notebook-page .plant-meta .shared { color: #285538; font-weight: 600 }
+  .notebook-page .obs-delete {
+    right: 0;
+    top: 0;
+    width: 44px;
+    height: 44px;
+    background: none;
+    box-shadow: none;
+    color: var(--muted);
+  }
+  .notebook-page .obs-delete:active { background: #fff0ec; color: #852d22 }
+
+  .detail.record { grid-template-columns: minmax(0, 1fr); border-radius: 16px }
+  .detail.record .detail-photo {
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 1.3;
+    max-height: min(44vh, 380px);
+    background: #edf1e8;
+  }
+  .detail.record .detail-photo img { object-fit: contain }
+  .detail.record .detail-intro { padding: clamp(.9rem, 4.5vw, 1.5rem); overflow-wrap: anywhere }
+  .detail.record .detail-intro h1 { font-size: 1.85rem; margin: .5rem 0 .25rem }
+  .detail.record .date { font-size: .85rem; margin: .25rem 0 1rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line) }
+  .detail.record h3 { font: 700 1.1rem/1.4 var(--serif) }
+  .detail.record .note { font-size: .96rem; margin: .45rem 0 1rem }
+  .detail.record .result-match,
+  .detail.record .share-preview { padding: .9rem; border: none; border-radius: 12px; font-size: .93rem }
+  .detail.record .result-match { padding-bottom: .3rem }
+  .detail.record .result-match p { margin-bottom: 0 }
+  .detail.record .text-link,
+  .detail.record .field input,
+  .detail.record .field select { min-height: 44px }
+  .detail.record .btns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem }
+  .detail.record .btns .btn { min-height: 46px; padding-inline: .24rem; font-size: .92rem; border-radius: 10px }
+  .detail.record .btns .text-link { grid-column: 1 / -1 }
+  .detail.record .record-delete { width: 100%; font-size: .88rem; margin-top: .5rem }
+  .detail.record .share-preview { scroll-margin-block: 1rem }
+  .detail.record .share-preview .btns { margin-top: .75rem }
+  .detail.record .field :is(select, input, textarea) { font-size: 16px; scroll-margin-block: 1.5rem }
+  .delete-dialog[open] { overscroll-behavior: contain; max-height: calc(100dvh - 2rem) }
+}

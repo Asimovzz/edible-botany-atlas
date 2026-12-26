@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>手机版预览 · 食植图鉴</title>
+  <link rel="icon" href="/app-icon.svg">
+  <style>
+    * { box-sizing:border-box }
+    body {
+      margin:0;
+      color:#183f30;
+      background:radial-gradient(ellipse at top,#fcfaf2,#e4ecdf);
+      min-height:100vh;
+      min-height:100dvh;
+      display:grid;
+      align-content:center;
+      justify-items:center;
+      gap:18px;
+      font:15px/1.5 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    }
+    header { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:24px }
+    h1 { font-size:16px; margin:0; letter-spacing:.04em }
+    fieldset { display:flex; gap:4px; margin:0; padding:4px; border:0; background:#ffffffbc; border-radius:25px }
+    label { cursor:pointer; position:relative; padding:6px 15px; font-size:14px; border-radius:22px }
+    input { position:absolute; width:1px; height:1px; opacity:0 }
+    label:has(:focus-visible) { outline:2px solid #ac6730 }
+    label:has(:checked) { background:#183f30; color:white }
+    a { color:inherit; text-underline-offset:4px; font-size:14px }
+    main {
+      --width:390px;
+      width:min(var(--width),calc(100% - 28px));
+      height:min(844px,calc(100dvh - 114px));
+      background:#fafaf6; border-radius:26px;
+      box-shadow:0 0 0 7px #1c352c,0 17px 50px #24392933;
+      overflow:hidden;
+    }
+    body:has(#small:checked) main { --width:320px }
+    body:has(#large:checked) main { --width:430px }
+    iframe { display:block; width:100%; height:100%; border:0 }
+    @media (max-width:570px) {
+      header { display:none }
+      main { width:100%; height:100dvh; border-radius:0; box-shadow:none }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>手机版预览</h1>
+    <fieldset aria-label="页面宽度">
+      <label><input type="radio" name="size" id="small">320 px</label>
+      <label><input type="radio" name="size" checked>390 px</label>
+      <label><input type="radio" name="size" id="large">430 px</label>
+    </fieldset>
+    <a href="/">打开电脑版</a>
+  </header>
+  <main><iframe src="/" title="食植图鉴手机版"></iframe></main>
+</body>
+</html>

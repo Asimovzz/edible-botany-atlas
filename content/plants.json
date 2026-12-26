@@ -1,0 +1,4372 @@
+[
+  {
+    "id": "cabbage",
+    "name": "结球甘蓝",
+    "latin": "Brassica oleracea Capitata Group",
+    "family": "十字花科",
+    "aliases": [
+      "卷心菜",
+      "包菜",
+      "圆白菜",
+      "洋白菜",
+      "紫甘蓝"
+    ],
+    "organ": "叶",
+    "part": "叶球里层层包裹的叶片",
+    "discovery": "剖面上一圈圈紧叠的叶子，共同围住了中央的生长点。",
+    "story": "卷心菜最先长出一圈舒展的莲座叶。随着新叶向内相抱、叶柄变短，植株中心才合成菜摊上熟悉的叶球。西兰花与它同属甘蓝，菜农收获的部位却大不一样。",
+    "tip": "纵切一个叶球，沿着一片叶从边缘追到基部，看看这些叶子都连在什么地方。",
+    "related": [
+      "broccoli",
+      "napa",
+      "brussels",
+      "kale",
+      "kohlrabi"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "45、48–50",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/cabbage.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "napa",
+    "name": "大白菜",
+    "latin": "Brassica rapa Pekinensis Group",
+    "family": "十字花科",
+    "aliases": [
+      "结球白菜",
+      "黄芽菜"
+    ],
+    "organ": "叶",
+    "part": "叶片及肥厚的叶柄和主脉",
+    "discovery": "一片白菜里，薄薄的叶面和脆厚的菜帮连成一体。",
+    "story": "古书把一类叶菜称作“菘”。从舒展的叶片到层层相抱的叶球，今天的大白菜留下了人们对鲜嫩、肥厚叶片的长期选择。它和圆白菜都能结球，却属于芸薹属的不同物种。",
+    "tip": "从外向内揭两片叶，比较叶色、叶柄宽度和叶脉。把整片菜叶与一棵卷心菜的叶片放在一起看。",
+    "related": [
+      "cabbage",
+      "bok-choy",
+      "turnip",
+      "purple-stem"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "19–26、34",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/napa.webp",
+    "topics": [
+      "十字花科",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "broccoli",
+    "name": "西兰花",
+    "latin": "Brassica oleracea Italica Group",
+    "family": "十字花科",
+    "aliases": [
+      "西蓝花",
+      "青花菜",
+      "绿花椰菜",
+      "绿菜花"
+    ],
+    "organ": "花",
+    "part": "成簇的未开放花蕾和嫩花梗",
+    "discovery": "花球表面那些紧挨着的绿色小颗粒，是已经形成、还没开放的花蕾。",
+    "story": "沿一小朵西兰花的嫩梗往上看，分枝尽头聚着许多独立的花蕾。它和花椰菜都属于甘蓝，同样收获膨大的花序，两者被端上餐桌时，花芽所处的发育阶段有所不同。",
+    "tip": "在自然光下侧拍一小朵，用放大画面辨认单个花蕾，再和花椰菜的花球表面对照。",
+    "related": [
+      "cauliflower",
+      "cabbage",
+      "brussels",
+      "kale"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "45、52–54",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/broccoli.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "cauliflower",
+    "name": "花椰菜",
+    "latin": "Brassica oleracea Botrytis Group",
+    "family": "十字花科",
+    "aliases": [
+      "花菜",
+      "菜花",
+      "白花菜"
+    ],
+    "organ": "花",
+    "part": "密集的花序分生组织及肉质花轴、花梗",
+    "discovery": "一颗花椰菜的花球，聚集着大量仍能继续形成分枝的幼嫩组织。",
+    "story": "把花球拆成几小朵，沿花梗可以看到反复分枝的轮廓。课上谈到，花序分生组织反复产生新的分生组织，花球因此渐渐膨大。若在适宜条件下继续生长，部分组织还能进一步发育并开花。",
+    "tip": "同时拍下整颗花球和一小枝的侧面，找找两个尺度上相似的分枝形状。",
+    "related": [
+      "broccoli",
+      "cabbage"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "52–54、69",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/cauliflower.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "radish",
+    "name": "萝卜",
+    "latin": "Raphanus sativus",
+    "family": "十字花科",
+    "aliases": [
+      "白萝卜",
+      "青萝卜",
+      "水萝卜",
+      "心里美萝卜",
+      "樱桃萝卜"
+    ],
+    "organ": "根",
+    "part": "膨大的肉质根，部分由下胚轴参与形成",
+    "discovery": "切开萝卜、咬碎细胞后，特有的辛辣气味就更加明显。",
+    "story": "十字花科植物的细胞受损后，酶与原先分隔的物质接触，可以生成带刺激性气味的异硫氰酸酯。萝卜和胡萝卜都把养分储藏在地下，萝卜与芥菜同科，胡萝卜则属于伞形科。",
+    "tip": "看看一根萝卜从叶基到尖端的形状。白皮、青皮和红皮都可能出现在萝卜中，可以把颜色与叶形一起记录。",
+    "related": [
+      "carrot",
+      "turnip",
+      "horseradish"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "6、8、10–12",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/radish.webp",
+    "topics": [
+      "十字花科",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "carrot",
+    "name": "胡萝卜",
+    "latin": "Daucus carota subsp. sativus",
+    "family": "伞形科",
+    "aliases": [
+      "甘笋"
+    ],
+    "organ": "根",
+    "part": "肉质贮藏根，以膨大的主根为主",
+    "discovery": "胡萝卜和萝卜的名字很像，也都吃根，却属于两个不同的科。",
+    "story": "课件把胡萝卜和萝卜并列在以根为食的农产品中。胡萝卜与小茴香同属伞形科，开花后形成的果实称为双悬果。按买菜时看到的部位归类，与按花和果实等特征梳理亲缘，会得出不同的分组。",
+    "tip": "如果叶还连着，拍下细碎分裂的叶片与根顶，留意食材上有哪些超出根部外形的线索。",
+    "related": [
+      "radish",
+      "sweet-potato",
+      "beet"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "38、45–46、99",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/carrot.webp",
+    "keywords": [
+      "胡萝卜素"
+    ],
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "sweet-potato",
+    "name": "甘薯",
+    "latin": "Ipomoea batatas",
+    "family": "旋花科",
+    "aliases": [
+      "红薯",
+      "番薯",
+      "红苕",
+      "山芋",
+      "紫薯",
+      "白薯"
+    ],
+    "organ": "根",
+    "part": "不定根膨大形成的贮藏根",
+    "discovery": "一根烤红薯里软糯的部分，来自植株用来储存养分的根。",
+    "story": "旋花科甘薯的茎节能长出不定根，其中一些逐渐膨大，把养分储存在地下。甘薯与马铃薯都有“薯”字，也都能长成沉甸甸的一块，只有马铃薯能在块茎表面找到按节分布的芽眼。",
+    "tip": "把甘薯和土豆并排，分别观察表皮、细根留下的痕迹和芽眼。用手里的特征说明你为什么这样判断。",
+    "related": [
+      "potato",
+      "cassava",
+      "yam"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "38、45–47、58–59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/sweet-potato.webp",
+    "keywords": [
+      "地瓜"
+    ],
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "potato",
+    "name": "马铃薯",
+    "latin": "Solanum tuberosum",
+    "family": "茄科",
+    "aliases": [
+      "土豆",
+      "洋芋",
+      "马铃薯块茎"
+    ],
+    "organ": "茎",
+    "part": "地下匍匐茎末端膨大的块茎",
+    "discovery": "土豆表面的小凹点是芽眼，它们标出了块茎上能够长芽的位置。",
+    "story": "茎有节，也能在相应位置长芽。马铃薯把养分积累在地下匍匐茎的末端，末端膨大便成了土豆。把它和同样从土里收获的甘薯放在一起，芽眼是理解这两种食材器官来源的一条线索。",
+    "tip": "转动一个完整的土豆，从几个角度寻找浅浅的芽眼，拍下它们在表面的分布。",
+    "related": [
+      "sweet-potato",
+      "taro",
+      "eggplant"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "46–47、58–59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/potato.webp",
+    "topics": [
+      "瓜类与茄科",
+      "蔬菜与藻类"
+    ],
+    "keywords": [
+      "块茎",
+      "芽眼"
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": "番茄",
+    "latin": "Solanum lycopersicum",
+    "family": "茄科",
+    "aliases": [
+      "西红柿",
+      "番茄果",
+      "小番茄",
+      "樱桃番茄",
+      "圣女果"
+    ],
+    "organ": "果实",
+    "part": "浆果的果皮、胎座及种子周围的组织",
+    "discovery": "糖度范围相同的两种番茄，仍能让人尝到不同的香气和酸甜层次。",
+    "story": "课堂里的北柿一号和北柿蜜球，标注的糖度范围同为 9–11。品种介绍分别提到了酸甜的层次感和浓郁的香味。要描述一颗番茄，还得考虑有机酸、挥发性香气物质与质地。",
+    "tip": "把自己的品尝笔记分成甜、酸、香和软硬四项。只拍到外形时，可以先写颜色、果形和切面。",
+    "related": [
+      "pepper",
+      "eggplant",
+      "chili"
+    ],
+    "source": {
+      "title": "舌尖上的番茄",
+      "pages": "31、84、93–94",
+      "file": "8.舌尖上的番茄2026.pdf"
+    },
+    "image": "/images/holiday-watercolor/tomato.webp",
+    "topics": [
+      "瓜类与茄科"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物四大发明",
+        "pages": "98",
+        "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pepper",
+    "name": "甜椒",
+    "latin": "Capsicum annuum",
+    "family": "茄科",
+    "aliases": [
+      "彩椒",
+      "灯笼甜椒",
+      "菜椒",
+      "柿子椒",
+      "圆甜椒",
+      "灯笼椒",
+      "甜辣椒"
+    ],
+    "organ": "果实",
+    "part": "肉质果壁",
+    "discovery": "红色甜椒也能吃起来温和。果实呈红的色素与造成辛辣感的辣椒素来自不同的过程。",
+    "story": "甜椒是辣椒中的一类栽培类型。许多辣椒成熟时在果皮积累红色的类胡萝卜素；能产生辣椒素的类型，主要在果实内部的胎座、隔膜腺体细胞中合成它。单凭表皮的红色无法读出辣度。",
+    "tip": "观察切开的甜椒，从外向内依次寻找果壁、隔膜和种子附着的部位。",
+    "related": [
+      "chili",
+      "tomato",
+      "eggplant"
+    ],
+    "source": {
+      "title": "舌尖上的辣椒",
+      "pages": "6、23–29",
+      "file": "9.舌尖上的辣椒.pdf"
+    },
+    "image": "/images/holiday-watercolor/pepper.webp",
+    "keywords": [
+      "青椒"
+    ],
+    "topics": [
+      "瓜类与茄科"
+    ]
+  },
+  {
+    "id": "eggplant",
+    "name": "茄子",
+    "latin": "Solanum melongena",
+    "family": "茄科",
+    "aliases": [
+      "茄",
+      "长茄子",
+      "圆茄",
+      "紫茄"
+    ],
+    "organ": "果实",
+    "part": "浆果的果皮、果肉及其中的种子",
+    "discovery": "长茄子在植物学上也是浆果；切开果肉，就能看到散布在里面的许多种子。",
+    "story": "茄子蒂部像一顶小帽子，那里保留着开花时的花萼。茄子、番茄和马铃薯都属于茄科，茄子与番茄端上餐桌时是植株的果实，土豆则来自地下的茎。知道亲缘关系后，还要单独问一句：我们吃的是哪个部位？",
+    "tip": "拍下蒂部留存的花萼，再看纵切面里的种子，把两处结构和一颗番茄相比较。",
+    "related": [
+      "tomato",
+      "potato"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "84–85",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/eggplant.webp",
+    "topics": [
+      "瓜类与茄科"
+    ]
+  },
+  {
+    "id": "corn",
+    "name": "玉米",
+    "latin": "Zea mays",
+    "family": "禾本科",
+    "aliases": [
+      "玉蜀黍",
+      "包谷",
+      "苞米",
+      "棒子",
+      "甜玉米",
+      "糯玉米"
+    ],
+    "organ": "果实",
+    "part": "果皮紧贴种皮的颖果，主要食用胚乳",
+    "discovery": "一根玉米棒是许多果实排在一起，每一粒玉米都是一枚颖果。",
+    "story": "一株玉米的雄花序位于植株顶端，雌花序从叶腋长出，外面包着苞叶。穗上的每个雌花子房各自发育成一粒玉米。籽粒中胚乳保存了大量淀粉，这也是玉米可以加工为多种食物的原因。",
+    "tip": "观察一粒完整的玉米，再看一整穗，分别指出哪一处对应一个果实，哪一处曾是一整个花序。",
+    "related": [
+      "rice",
+      "wheat",
+      "sorghum"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "9–13、62",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/corn.webp",
+    "keywords": [
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "grape",
+    "name": "葡萄",
+    "latin": "Vitis spp.",
+    "family": "葡萄科",
+    "aliases": [
+      "提子",
+      "青提",
+      "红提",
+      "葡萄果",
+      "阳光玫瑰",
+      "巨峰葡萄"
+    ],
+    "organ": "果实",
+    "part": "成串着生的浆果",
+    "discovery": "一串红皮白肉的葡萄，也有可能酿出白葡萄酒。",
+    "story": "课件把鲜食与酿酒葡萄放在一起比较，酿酒类型的果粒往往较小、皮较厚。让葡萄汁与果皮浸渍，会带出色素和部分单宁。较早分离果皮，则能留下颜色较浅的汁。品种和加工方式共同影响了最后一杯的颜色。",
+    "tip": "剥开一颗有色葡萄，把果皮和果肉放在一起观察，分别记录它们的颜色。",
+    "related": [
+      "kiwi",
+      "tea",
+      "tomato"
+    ],
+    "source": {
+      "title": "葡萄与葡萄酒品鉴",
+      "pages": "7–9",
+      "file": "3.葡萄与葡萄酒品鉴-202609 - for students.pdf"
+    },
+    "image": "/images/holiday-watercolor/grape.webp",
+    "keywords": [
+      "葡萄酒",
+      "酿酒葡萄",
+      "鲜食葡萄",
+      "单宁"
+    ],
+    "topics": [
+      "水果与坚果",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "葡萄驯化与葡萄酒",
+        "pages": "14–15",
+        "file": "3.葡萄驯化与葡萄酒-202609 - for students.pdf"
+      }
+    ]
+  },
+  {
+    "id": "watermelon",
+    "name": "西瓜",
+    "latin": "Citrullus lanatus",
+    "family": "葫芦科",
+    "aliases": [
+      "有籽西瓜",
+      "无籽西瓜",
+      "西瓜果"
+    ],
+    "organ": "果实",
+    "part": "瓠果内部的肉质组织，主要为发达的胎座",
+    "discovery": "今天熟悉的甜瓜瓤，保留着人类在栽培过程中对苦味、糖分与瓤色的选择。",
+    "story": "西瓜课把两个过程分开讲：果实苦味的消退，以及糖分积累的变化。甜味和瓤色都经历了驯化与改良。还有专供切条的脆硬肉西瓜，可以看出人们对一只好瓜的期待也与吃法有关。",
+    "tip": "记录剖面的瓤色、纹理和种子的位置。入口的甜度另外记录，日后可以比较外观相近的瓜是否同样甜。",
+    "related": [
+      "melon",
+      "cucumber",
+      "pumpkin"
+    ],
+    "source": {
+      "title": "西瓜的演化、驯化和遗传改良",
+      "pages": "28–29、48",
+      "file": "5.西瓜的演化、驯化和遗传改良 20261011.pdf"
+    },
+    "image": "/images/holiday-watercolor/watermelon.webp",
+    "topics": [
+      "瓜类与茄科"
+    ]
+  },
+  {
+    "id": "orange",
+    "name": "甜橙",
+    "latin": "Citrus × sinensis",
+    "family": "芸香科",
+    "aliases": [
+      "橙子",
+      "脐橙",
+      "血橙",
+      "冰糖橙",
+      "甜橙果"
+    ],
+    "organ": "果实",
+    "part": "柑果囊瓣里的汁胞",
+    "discovery": "橙瓣里一根根能挤出果汁的小囊，是从内果皮向内发育的汁胞。",
+    "story": "橙子的有色外皮布着油胞，下面连着白色海绵状的中果皮，再向里就是分成数瓣的果实。红肉脐橙与血橙都有红色果肉，课件用它们说明，番茄红素和花青素都能给柑橘果肉带来红色。",
+    "tip": "剥下一小片橙皮，在侧光下找有色皮层的小点，再轻轻展开一瓣果肉看看里面的汁胞。",
+    "related": [
+      "pomelo",
+      "grapefruit",
+      "mandarin",
+      "kumquat"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "61–62、68、80–81",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/orange.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族"
+    ]
+  },
+  {
+    "id": "pomelo",
+    "name": "柚",
+    "latin": "Citrus maxima",
+    "family": "芸香科",
+    "aliases": [
+      "柚子",
+      "蜜柚",
+      "沙田柚",
+      "文旦柚",
+      "文旦",
+      "琯溪蜜柚",
+      "马家柚"
+    ],
+    "organ": "果实",
+    "part": "柑果囊瓣里的汁胞",
+    "discovery": "柚瓣的膜里整齐地装着一束束汁胞，撕开一瓣就能逐个看清。",
+    "story": "柚子厚实的白瓤和半透明的汁胞，处在果实的不同层次。它还和甜橙共同出现在另一种水果的谱系里：葡萄柚来自柚与甜橙的杂交。名字里带着“葡萄”，它的亲缘故事却要在柑橘中寻找。",
+    "tip": "从已有的柚子切面辨认有色外皮、白瓤、囊瓣和汁胞。再与甜橙比较同一层结构的厚薄。",
+    "related": [
+      "orange",
+      "grapefruit",
+      "lemon"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "10、13、61–62",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/pomelo.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族"
+    ]
+  },
+  {
+    "id": "soybean",
+    "name": "大豆",
+    "latin": "Glycine max",
+    "family": "豆科",
+    "aliases": [
+      "黄豆",
+      "毛豆",
+      "青大豆",
+      "黑大豆",
+      "菽",
+      "大豆荚"
+    ],
+    "organ": "种子",
+    "part": "嫩种子是毛豆，成熟种子可加工成豆浆和豆腐",
+    "discovery": "毛豆和黄豆，常常只是同一株大豆在不同时间交出的收成。",
+    "story": "野生大豆成熟时容易炸荚，种子弹开有利于传播。农人却希望豆子留在荚里，等到收获。课件将不易裂荚、种子增大和种皮变化并列，展示驯化改变了哪些性状。",
+    "tip": "剥开一粒毛豆，分开两片肥厚的子叶，看看胚芽藏在哪一端。",
+    "related": [
+      "pea",
+      "peanut",
+      "mung"
+    ],
+    "source": {
+      "title": "舌尖上的大豆",
+      "pages": "6–7、10–16、21–25",
+      "file": "12.第十四讲-舌尖上的大豆.pdf"
+    },
+    "image": "/images/holiday-watercolor/soybean.webp",
+    "keywords": [
+      "黑豆",
+      "豆浆",
+      "豆腐",
+      "豆豉",
+      "豆芽",
+      "酱油",
+      "五谷",
+      "共生固氮",
+      "根瘤"
+    ],
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "kiwi",
+    "name": "猕猴桃",
+    "latin": "Actinidia chinensis / A. deliciosa",
+    "family": "猕猴桃科",
+    "aliases": [
+      "奇异果",
+      "中华猕猴桃",
+      "美味猕猴桃",
+      "绿心猕猴桃",
+      "黄心猕猴桃",
+      "红心猕猴桃"
+    ],
+    "organ": "果实",
+    "part": "浆果的果肉和中央果心",
+    "discovery": "一片猕猴桃上围成圈的黑籽，记录了花粉到达雌花之后的故事。",
+    "story": "常见栽培猕猴桃雌雄异株。果园里一部分植株负责提供花粉，另一部分结果。课件还把中华猕猴桃和美味猕猴桃放在一起，讨论人们怎样选择果色、大小和风味。",
+    "tip": "横切后找出果心、种子和外圈果肉。再看不同果色的切片，比较颜色从哪里开始变化。",
+    "related": [
+      "grape",
+      "strawberry"
+    ],
+    "source": {
+      "title": "舌尖上的猕猴桃",
+      "pages": "18–21、29–36",
+      "file": "13.舌尖上的猕猴桃.pdf"
+    },
+    "image": "/images/holiday-watercolor/kiwi.webp",
+    "keywords": [
+      "雌雄异株",
+      "海沃德",
+      "童期"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "rice",
+    "name": "水稻",
+    "latin": "Oryza sativa",
+    "family": "禾本科",
+    "aliases": [
+      "稻",
+      "稻谷",
+      "大米",
+      "稻米",
+      "粳米",
+      "籼米",
+      "糯米",
+      "粳稻",
+      "籼稻",
+      "糯稻",
+      "稻子"
+    ],
+    "organ": "果实",
+    "part": "稻谷去壳后留下的颖果，精米以胚乳为主",
+    "discovery": "一粒米可以同时是长粒的籼米和黏糯的糯米。",
+    "story": "籼和粳说的是稻的不同谱系，糯说的是籽粒的淀粉组成。糯稻的胚乳几乎全是支链淀粉，籼稻和粳稻里都能选出糯性品种。",
+    "tip": "找两袋糯米，看看包装上有没有“籼糯”或“粳糯”，再比较米粒长宽。",
+    "related": [
+      "wheat",
+      "wild-rice"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "29–33、62",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/rice.webp",
+    "keywords": [
+      "籼糯",
+      "粳糯",
+      "支链淀粉",
+      "五谷",
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "wheat",
+    "name": "小麦",
+    "latin": "Triticum aestivum",
+    "family": "禾本科",
+    "aliases": [
+      "普通小麦",
+      "面包小麦",
+      "麦粒"
+    ],
+    "organ": "果实",
+    "part": "颖果，白面粉主要来自胚乳",
+    "discovery": "一粒麦子带着三套祖先基因组留下的痕迹。",
+    "story": "课上用 A、B、D 三个字母追溯普通小麦的身世。它的祖先经历了不止一次杂交与染色体加倍，今天的普通小麦有六套染色体，记作 AABBDD。面食的原料里藏着一部演化史。",
+    "tip": "把完整麦粒和白面粉放在一起，找出麦粒的纵沟，想想磨粉时哪些外层会被分离。",
+    "related": [
+      "barley",
+      "rice"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "50–59、61–64",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/wheat.webp",
+    "keywords": [
+      "面粉",
+      "五谷",
+      "颖果",
+      "六倍体"
+    ],
+    "topics": [
+      "谷物与竹"
+    ],
+    "additionalSources": [
+      {
+        "title": "课程开篇与育种案例",
+        "pages": "31–35",
+        "file": "0.2026年秋舌尖上的植物学开课20260910-邓(1).pdf"
+      }
+    ]
+  },
+  {
+    "id": "chili",
+    "name": "辣椒",
+    "latin": "Capsicum spp.",
+    "family": "茄科",
+    "aliases": [
+      "尖椒",
+      "线椒",
+      "小米辣",
+      "小米椒",
+      "朝天椒",
+      "红辣椒",
+      "青辣椒",
+      "螺丝椒",
+      "辣子",
+      "海椒"
+    ],
+    "organ": "果实",
+    "part": "浆果的果皮、胎座和隔膜",
+    "discovery": "红色集中在果皮，辣椒素则主要在果实内部的胎座和隔膜上合成。",
+    "story": "种子紧贴胎座，很容易沾上辣椒素，于是背上了“最辣”的名声。课件把果实转红和辣味形成分开讲，这也解释了为什么会有红艳的甜椒和辛辣的青椒。",
+    "tip": "看课件的纵剖图，顺着种子找到它们附着的浅色组织，再比一比甜椒。",
+    "related": [
+      "pepper",
+      "sichuan-pepper"
+    ],
+    "source": {
+      "title": "舌尖上的辣椒",
+      "pages": "6、24–29",
+      "file": "9.舌尖上的辣椒.pdf"
+    },
+    "image": "/images/holiday-watercolor/chili.webp",
+    "keywords": [
+      "青椒",
+      "辣椒素",
+      "辣椒红素"
+    ],
+    "topics": [
+      "瓜类与茄科",
+      "香料与香草",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "次生代谢",
+        "pages": "69–71",
+        "file": "14第八讲-次生代谢.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cucumber",
+    "name": "黄瓜",
+    "latin": "Cucumis sativus",
+    "family": "葫芦科",
+    "aliases": [
+      "胡瓜",
+      "青瓜",
+      "刺黄瓜",
+      "水果黄瓜"
+    ],
+    "organ": "果实",
+    "part": "通常采收尚未完全成熟的瓠果",
+    "discovery": "菜摊上脆绿的黄瓜，种子通常还很柔嫩。",
+    "story": "黄瓜与西瓜同属葫芦科。餐桌上挑黄瓜看重幼果的脆嫩，挑西瓜却多等到果肉积累了糖分。两种吃法，恰好选中了果实发育的不同时间。",
+    "tip": "横看一片黄瓜，找出靠近中央的种子和外面较厚的果肉。",
+    "related": [
+      "watermelon",
+      "melon",
+      "loofah"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "43–44",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/cucumber.webp",
+    "topics": [
+      "瓜类与茄科",
+      "蔬菜与藻类"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "79–80",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ginger",
+    "name": "生姜",
+    "latin": "Zingiber officinale",
+    "family": "姜科",
+    "aliases": [
+      "姜",
+      "鲜姜",
+      "老姜",
+      "嫩姜",
+      "子姜",
+      "仔姜",
+      "干姜",
+      "姜块"
+    ],
+    "organ": "茎",
+    "part": "在地下横向生长的根状茎",
+    "discovery": "姜块表面一圈圈的节和突起的芽，透露了它的茎身份。",
+    "story": "枝杈状的姜块能从芽的位置继续分枝。厨房里切开一片姜，挥发油带来姜香，姜辣素等成分贡献辛辣。气味和刺激感又给形态观察添了两条线索。",
+    "tip": "沿姜块表面的环纹找芽点，再和一根没有明显节的胡萝卜对照。",
+    "related": [
+      "turmeric",
+      "lotus"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "17–18",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/ginger.webp",
+    "topics": [
+      "香料与香草",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "sichuan-pepper",
+    "name": "花椒",
+    "latin": "Zanthoxylum bungeanum",
+    "family": "芸香科",
+    "aliases": [
+      "蜀椒",
+      "川椒",
+      "巴椒",
+      "红花椒",
+      "大红袍花椒"
+    ],
+    "organ": "果实",
+    "part": "开裂后带油点的芳香果皮",
+    "discovery": "一口麻辣，麻和辣走的是两条感觉通路。",
+    "story": "花椒的羟基山椒素能带来类似振动的麻感，辣椒素则会激活与热刺激有关的感受器。两者在一道菜里相遇，能被分别描述。",
+    "tip": "放大一粒干花椒，找表面的凸起油点，区分红色果皮和黑色种子。",
+    "related": [
+      "chili",
+      "prickly-ash"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "12–16",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/sichuan-pepper.webp",
+    "keywords": [
+      "山椒素",
+      "麻辣",
+      "五香粉"
+    ],
+    "topics": [
+      "香料与香草",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "95–97",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barley",
+    "name": "大麦",
+    "latin": "Hordeum vulgare",
+    "family": "禾本科",
+    "aliases": [
+      "大麦粒",
+      "青稞",
+      "裸大麦",
+      "皮大麦"
+    ],
+    "organ": "果实",
+    "part": "含淀粉的颖果",
+    "discovery": "大麦穗上向外伸出的长刺，叫作芒。",
+    "story": "把大麦和小麦放进同一张照片，很容易先看到芒。再看用途，小麦常磨粉做面食，大麦的另一条重要去向是制成麦芽。两者都把大量养分储存在颖果的胚乳里。",
+    "tip": "对照课件中的两种麦穗，沿着穗轴数一数，每个节上有几个小穗。",
+    "related": [
+      "wheat",
+      "oat"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "50–52、62",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/barley.webp",
+    "keywords": [
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "millet",
+    "name": "粟",
+    "latin": "Setaria italica",
+    "family": "禾本科",
+    "aliases": [
+      "谷子",
+      "小米",
+      "稷",
+      "谷穗"
+    ],
+    "organ": "果实",
+    "part": "脱去外壳的谷粒称为小米",
+    "discovery": "一穗沉甸甸的谷子，和路边的狗尾草有亲缘关系。",
+    "story": "课件把北方早期驯化的谷子与野生狗尾草并排展示。穗子变大、成熟后籽粒不容易自行散落，让人可以把更多谷粒一起带回家。课上讲五谷时用“稷”指这类粮食。",
+    "tip": "看一穗谷子有没有细毛，再比较狗尾草穗子的粗细和弯曲程度。",
+    "related": [
+      "broomcorn",
+      "sorghum"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "23、26–27",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/millet.webp",
+    "keywords": [
+      "五谷",
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "broomcorn",
+    "name": "黍",
+    "latin": "Panicum miliaceum",
+    "family": "禾本科",
+    "aliases": [
+      "黍子",
+      "糜子",
+      "黍米",
+      "黄米",
+      "大黄米",
+      "糜米"
+    ],
+    "organ": "果实",
+    "part": "脱壳的颖果，糯性类型常加工成大黄米",
+    "discovery": "同样是黄色的小粒粮食，黍和粟各有一席五谷之位。",
+    "story": "课件用有黏性的黄米和普通小米作对照。黍的穗轴分出许多细枝，籽粒散布在枝梢，粟的穗子通常更紧密。脱壳以后，两种谷物就更容易被混叫了。",
+    "tip": "把黄米和小米摊在白纸上，对比颗粒大小，再看课件中的整穗。",
+    "related": [
+      "millet",
+      "rice"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "23、26–27",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/broomcorn.webp",
+    "keywords": [
+      "五谷",
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "sorghum",
+    "name": "高粱",
+    "latin": "Sorghum bicolor",
+    "family": "禾本科",
+    "aliases": [
+      "红高粱",
+      "高粱米",
+      "蜀黍"
+    ],
+    "organ": "果实",
+    "part": "成熟颖果，去皮后加工成高粱米",
+    "discovery": "红高粱的一穗米，分散在许多小枝末端。",
+    "story": "课件把高粱、粟和玉米排在一起。剥去名字里的“米”，看籽粒着生的位置就能看出差别。高粱的穗轴层层分枝，玉米的籽粒却紧贴在一根粗大的穗轴上。",
+    "tip": "找出高粱穗的主轴，再沿一条侧枝追到顶端的谷粒。",
+    "related": [
+      "corn",
+      "millet"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "64、67",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/sorghum.webp",
+    "keywords": [
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "sugarcane",
+    "name": "甘蔗",
+    "latin": "Saccharum spp.",
+    "family": "禾本科",
+    "aliases": [
+      "甘蔗秆",
+      "果蔗",
+      "紫皮甘蔗",
+      "竹蔗"
+    ],
+    "organ": "茎",
+    "part": "富含蔗糖的地上茎",
+    "discovery": "一截甘蔗上的硬圈，标出了茎的节。",
+    "story": "禾本科植物的秆常分成节和节间。甘蔗的节间伸得很长，里面充满富含糖汁的薄壁组织。水稻把淀粉存进谷粒，甘蔗把可溶性的糖大量存进茎里。",
+    "tip": "比较相邻两节的距离，找一找硬圈旁边的小芽。",
+    "related": [
+      "bamboo",
+      "beet",
+      "monk-fruit"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "47、59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/sugarcane.webp",
+    "topics": [
+      "谷物与竹",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "卡路里之王禾本科",
+        "pages": "6–8",
+        "file": "6.卡路里之王禾本科-20261029.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bamboo",
+    "name": "竹笋",
+    "latin": "Bambusoideae",
+    "family": "禾本科",
+    "aliases": [
+      "竹",
+      "毛竹笋",
+      "冬笋",
+      "春笋",
+      "笋",
+      "竹子"
+    ],
+    "organ": "茎",
+    "part": "竹子从地下茎抽出的幼嫩新梢",
+    "discovery": "竹笋纵切面上密密的横隔，预告了未来的一节节竹秆。",
+    "story": "竹属于禾本科。笋还藏在层层笋箨里时，节与节之间挨得很近。随着节间伸长、组织逐渐木质化，柔嫩的笋就长成了坚韧的竹秆。",
+    "tip": "沿笋尖到基部看一遍，比较横隔的间距和外面笋箨的着生位置。",
+    "related": [
+      "sugarcane",
+      "asparagus"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "71–75",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/bamboo.webp",
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "wild-rice",
+    "name": "茭白",
+    "latin": "Zizania latifolia",
+    "family": "禾本科",
+    "aliases": [
+      "菰",
+      "菰笋",
+      "高笋",
+      "高瓜",
+      "茭笋",
+      "水笋"
+    ],
+    "organ": "茎",
+    "part": "菰受菰黑粉菌影响而膨大的嫩茎",
+    "discovery": "古诗里的雕胡饭和今天的炒茭白，来自同一种水草。",
+    "story": "正常开花结实的菰能收获菰米，但籽粒成熟早晚不一，成熟后又容易脱落。菰黑粉菌改变了嫩茎的发育，膨大的茎成为茭白。人们后来更常收获这个部位。",
+    "tip": "看茭白外面的绿色叶鞘，沿着白色主体找出茎和叶相接的地方。",
+    "related": [
+      "rice",
+      "bamboo",
+      "kelp"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "40–49",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/wild-rice.webp",
+    "keywords": [
+      "雕胡米",
+      "菰米"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  },
+  {
+    "id": "peanut",
+    "name": "花生",
+    "latin": "Arachis hypogaea",
+    "family": "豆科",
+    "aliases": [
+      "落花生",
+      "花生米",
+      "花生仁",
+      "长生果"
+    ],
+    "organ": "种子",
+    "part": "荚果里的种子，主要吃两片子叶",
+    "discovery": "花生壳和豌豆荚是同一类结构。",
+    "story": "花生在地上开花，受精后子房被伸长的果针带入土中发育。带网纹的外壳来自果皮，紧贴花生仁的红衣才是种皮。即使在泥土里长大，花生仍然结荚果。",
+    "tip": "剥开一枚带壳花生，依次辨认硬壳、红衣、子叶和两片子叶间的小胚芽。",
+    "related": [
+      "pea",
+      "soybean"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96、99",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/peanut.webp",
+    "topics": [
+      "豆类与油料"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "89–90",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pea",
+    "name": "豌豆",
+    "latin": "Pisum sativum",
+    "family": "豆科",
+    "aliases": [
+      "青豌豆",
+      "豌豆粒",
+      "豌豆荚",
+      "荷兰豆",
+      "甜脆豆"
+    ],
+    "organ": "种子",
+    "part": "常吃未成熟种子，嫩荚型也吃荚壁",
+    "discovery": "一荚豌豆里，每颗豆子曾经都连在豆荚的同一侧。",
+    "story": "课件用豌豆演示一朵花怎样形成一个果实。子房壁长成两片荚壁，里面的胚珠长成种子。因此剥开豆荚，可以同时看到果实和种子两个层次。",
+    "tip": "沿豆荚接缝轻轻掰开，看每颗豌豆连向哪一条边。",
+    "related": [
+      "bean",
+      "soybean"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–97、99",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/pea.webp",
+    "topics": [
+      "豆类与油料"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "89–90",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bean",
+    "name": "菜豆",
+    "latin": "Phaseolus vulgaris",
+    "family": "豆科",
+    "aliases": [
+      "四季豆",
+      "芸豆",
+      "架豆",
+      "菜豆角",
+      "扁芸豆"
+    ],
+    "organ": "果实",
+    "part": "嫩荚果，成熟种子也作杂豆",
+    "discovery": "一根四季豆，连着果皮和里面尚未长大的种子。",
+    "story": "豆科植物的荚果来自一枚心皮。采摘早时荚壁柔嫩，越往后种子越饱满，荚壁就越容易纤维化。同一株菜豆可以给人留下不同的收获物。",
+    "tip": "把一根菜豆纵向打开，对照外面的鼓包和里面的种子位置。",
+    "related": [
+      "pea",
+      "cowpea",
+      "hyacinth-bean"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "89–90",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/bean.webp",
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "sunflower",
+    "name": "向日葵",
+    "latin": "Helianthus annuus",
+    "family": "菊科",
+    "aliases": [
+      "葵花",
+      "葵花籽",
+      "葵瓜子",
+      "油葵"
+    ],
+    "organ": "种子",
+    "part": "瘦果内的种仁",
+    "discovery": "一朵向日葵其实是一盘花，一粒带壳的瓜子则是一枚果实。",
+    "story": "花盘边缘醒目的舌状花负责招引访花者，中央密密排列的管状花才是结实的主力。嗑开的硬壳是果皮，里面的瓜子仁主要是种子的子叶。",
+    "tip": "对照花盘和带壳瓜子，找一找花盘上每个小格子对应的果实。",
+    "related": [
+      "peanut",
+      "sesame"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "75–76",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/sunflower.webp",
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "sesame",
+    "name": "芝麻",
+    "latin": "Sesamum indicum",
+    "family": "胡麻科",
+    "aliases": [
+      "黑芝麻",
+      "白芝麻",
+      "芝麻籽"
+    ],
+    "organ": "种子",
+    "part": "富含油脂的成熟种子",
+    "discovery": "一颗小小的芝麻，把大量能量装进了油脂里。",
+    "story": "课上把稻米、大豆和芝麻放在一起比较。稻米以淀粉见长，大豆富含蛋白质，芝麻则以油脂出名。对幼苗来说，这些都是展开绿叶前可以动用的储备。",
+    "tip": "观察芝麻粒扁平的轮廓，再对照芝麻酱表面自然浮出的油层。",
+    "related": [
+      "soybean",
+      "sunflower"
+    ],
+    "source": {
+      "title": "植物与食物",
+      "pages": "18–19、26、28",
+      "file": "1.2026舌尖第一讲-植物与食物.pdf"
+    },
+    "image": "/images/holiday-watercolor/sesame.webp",
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "chestnut",
+    "name": "板栗",
+    "latin": "Castanea mollissima",
+    "family": "壳斗科",
+    "aliases": [
+      "栗",
+      "栗子",
+      "毛栗",
+      "板栗仁"
+    ],
+    "organ": "种子",
+    "part": "坚果里的种子，主要是子叶",
+    "discovery": "栗子外面的刺球、褐色硬壳和栗仁分别属于三层结构。",
+    "story": "课件把板栗列为坚果。一个带刺的总苞里可以装下几枚果实，每枚栗子都有自己的褐色果皮。剥开硬壳后，栗仁外面还包着一层薄薄的种皮。",
+    "tip": "并排放一枚圆鼓的栗子和一枚两面扁的栗子，猜它们在刺球里的位置。",
+    "related": [
+      "peanut",
+      "ginkgo"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96、99",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/chestnut.webp",
+    "topics": [
+      "水果与坚果"
+    ],
+    "keywords": [
+      "坚果"
+    ]
+  },
+  {
+    "id": "pumpkin",
+    "name": "南瓜",
+    "latin": "Cucurbita spp.",
+    "family": "葫芦科",
+    "aliases": [
+      "倭瓜",
+      "番瓜",
+      "老南瓜",
+      "贝贝南瓜",
+      "栗面南瓜"
+    ],
+    "organ": "果实",
+    "part": "瓠果的肉质果壁，种仁也可利用",
+    "discovery": "南瓜瓤里的种子和瓜肉，是同一朵花留下的两种结构。",
+    "story": "南瓜和西瓜都结瓠果。把南瓜从中间剖开，外面厚实的部分来自果壁，种子集中在内部纤维状的胎座上。拿掉瓜瓤后，瓜肉仍然能保持一个完整的壳形。",
+    "tip": "看一瓣带瓤的南瓜，从种子沿着丝状组织追到厚果肉。",
+    "related": [
+      "winter-melon",
+      "watermelon"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–98",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/pumpkin.webp",
+    "topics": [
+      "瓜类与茄科"
+    ]
+  },
+  {
+    "id": "winter-melon",
+    "name": "冬瓜",
+    "latin": "Benincasa hispida",
+    "family": "葫芦科",
+    "aliases": [
+      "毛冬瓜",
+      "节瓜"
+    ],
+    "organ": "果实",
+    "part": "瓠果的肉质果壁",
+    "discovery": "有些成熟冬瓜看上去像落了霜，果皮却依然是绿的。",
+    "story": "课件把冬瓜与南瓜、甜瓜放在同一个科里。许多冬瓜成熟时表面有浅色蜡粉，切开后又能看到厚实的白色果壁和中央的种子。外表和切面给出了两组不同线索。",
+    "tip": "比较一只带粉的冬瓜和一只光皮黄瓜，记录果面光泽和果壁厚度。",
+    "related": [
+      "pumpkin",
+      "cucumber"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "79–80",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/winter-melon.webp",
+    "topics": [
+      "瓜类与茄科"
+    ]
+  },
+  {
+    "id": "melon",
+    "name": "甜瓜",
+    "latin": "Cucumis melo",
+    "family": "葫芦科",
+    "aliases": [
+      "香瓜",
+      "哈密瓜",
+      "网纹瓜",
+      "蜜瓜",
+      "白兰瓜",
+      "厚皮甜瓜"
+    ],
+    "organ": "果实",
+    "part": "成熟瓠果的肉质果壁",
+    "discovery": "哈密瓜和黄瓜在分类上比哈密瓜和西瓜更近。",
+    "story": "甜瓜与黄瓜都属于黄瓜属。网纹、果色和香气随甜瓜品种而变，横切后常能看到包着种子的中央空腔。西瓜的种子则通常散在膨大的胎座组织里。",
+    "tip": "把甜瓜和西瓜的横切面并排看，先找种子，再圈出最常吃的区域。",
+    "related": [
+      "cucumber",
+      "watermelon"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "79–81",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/melon.webp",
+    "topics": [
+      "瓜类与茄科"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物四大发明",
+        "pages": "98",
+        "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+      }
+    ]
+  },
+  {
+    "id": "turnip",
+    "name": "芜菁",
+    "latin": "Brassica rapa Rapifera Group",
+    "family": "十字花科",
+    "aliases": [
+      "蔓菁",
+      "圆根",
+      "盘菜"
+    ],
+    "organ": "根",
+    "part": "膨大的下胚轴和主根上部",
+    "discovery": "芜菁长得像萝卜，在家谱上却更靠近白菜。",
+    "story": "课件从野生芸薹讲起。不同地区的人保留了不同性状，有的类型把养分积在地下，形成芜菁。另一些展开肥厚的叶片，后来成为熟悉的白菜。",
+    "tip": "比较芜菁和小白菜的叶基，再找出芜菁膨大部位下端渐细的主根。",
+    "related": [
+      "bok-choy",
+      "radish"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "13–14、47",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/turnip.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "bok-choy",
+    "name": "小白菜",
+    "latin": "Brassica rapa Chinensis Group",
+    "family": "十字花科",
+    "aliases": [
+      "上海青",
+      "青江菜",
+      "瓢儿白",
+      "不结球白菜",
+      "小油菜",
+      "青梗菜"
+    ],
+    "organ": "叶",
+    "part": "舒展的叶片和肥厚的叶柄",
+    "discovery": "小白菜把一片片叶子摊开，大白菜把里面的叶子抱成球。",
+    "story": "在白菜家族里，人们既挑选叶柄的颜色和厚度，也挑选叶片展开的角度。从直立的青菜到贴地生长的塌菜，许多差别在结球之前就看得出来。",
+    "tip": "从上方拍一棵小白菜，观察叶柄向外张开的角度，再看大白菜的菜心。",
+    "related": [
+      "napa",
+      "purple-stem"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "28–31、34",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/bok-choy.webp",
+    "keywords": [
+      "青菜",
+      "塌菜",
+      "乌塌菜",
+      "散叶白菜"
+    ],
+    "topics": [
+      "十字花科",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "rapeseed",
+    "name": "油菜",
+    "latin": "Brassica spp.",
+    "family": "十字花科",
+    "aliases": [
+      "油菜花",
+      "油菜籽",
+      "菜籽",
+      "甘蓝型油菜",
+      "白菜型油菜",
+      "芥菜型油菜",
+      "油用油菜"
+    ],
+    "organ": "种子",
+    "part": "长角果内可榨油的种子",
+    "discovery": "春天的金黄花田里，最后榨出油的是一粒粒小种子。",
+    "story": "课件区分白菜型、芥菜型和甘蓝型油菜。油菜可以利用部分稻田冬季的空档，增加了油脂来源。讲到铁锅和炒菜时，一片花田也成了饮食史的一部分。",
+    "tip": "找一枝下部已结果、上部还开花的油菜，看看四瓣花下方细长的角果。",
+    "related": [
+      "mustard",
+      "sesame"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "32–42",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/rapeseed.webp",
+    "keywords": [
+      "菜籽油"
+    ],
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "mustard",
+    "name": "芥菜",
+    "latin": "Brassica juncea",
+    "family": "十字花科",
+    "aliases": [
+      "雪里蕻",
+      "雪里红",
+      "叶用芥菜",
+      "茎用芥菜",
+      "榨菜",
+      "芥菜籽",
+      "芥子"
+    ],
+    "organ": "叶",
+    "part": "叶用类型收叶，榨菜取膨大的茎，芥子可调味",
+    "discovery": "雪里蕻和榨菜的原料可以属于同一个物种。",
+    "story": "芥菜有不同栽培类型，人们分别选择了叶、茎和种子。研碎芥子做芥末时，原本分隔的成分有机会接触，酶促反应产生带冲鼻气味的异硫氰酸酯。",
+    "tip": "比较雪里蕻叶片和整块榨菜的外形，找一找两者的叶脉和叶痕。",
+    "related": [
+      "horseradish",
+      "rapeseed"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "5–9、39–41",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/mustard.webp",
+    "keywords": [
+      "芥末",
+      "芥末籽"
+    ],
+    "topics": [
+      "十字花科",
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "香料植物",
+        "pages": "6、66",
+        "file": "11.第十二讲-香料植物.pdf"
+      }
+    ]
+  },
+  {
+    "id": "brussels",
+    "name": "抱子甘蓝",
+    "latin": "Brassica oleracea Gemmifera Group",
+    "family": "十字花科",
+    "aliases": [
+      "孢子甘蓝",
+      "球芽甘蓝",
+      "芽甘蓝",
+      "迷你卷心菜",
+      "布鲁塞尔卷心菜"
+    ],
+    "organ": "芽",
+    "part": "叶腋处膨大成球的侧芽",
+    "discovery": "一株抱子甘蓝能沿着茎干长出几十个迷你叶球。",
+    "story": "卷心菜的叶片围着顶端的生长点合抱，抱子甘蓝则把许多叶腋里的侧芽养成了小球。长在什么位置，是辨认这两种甘蓝最直接的线索。",
+    "tip": "看整株的照片，找出小球与大叶柄相接的位置，再纵看一个小球的中心。",
+    "related": [
+      "cabbage",
+      "kohlrabi"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "45、56–58",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/brussels.webp",
+    "keywords": [
+      "腋芽",
+      "侧芽"
+    ],
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "kale",
+    "name": "羽衣甘蓝",
+    "latin": "Brassica oleracea Acephala Group",
+    "family": "十字花科",
+    "aliases": [
+      "卷叶甘蓝",
+      "无头甘蓝",
+      "绿叶甘蓝"
+    ],
+    "organ": "叶",
+    "part": "散开的叶片",
+    "discovery": "羽衣甘蓝一片叶子的边缘，就能展开许多细密的褶皱。",
+    "story": "甘蓝家族里有的类型形成叶球，有的把花序养得肥大。羽衣甘蓝保留舒展的叶丛，叶缘、叶色和叶面起伏又成为选择的对象，课件还展示了观赏类型。",
+    "tip": "从侧面看叶缘起伏，再沿粗壮的主脉追到叶柄。",
+    "related": [
+      "cabbage",
+      "broccoli"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "44–45、59–60",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/kale.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "kohlrabi",
+    "name": "球茎甘蓝",
+    "latin": "Brassica oleracea Gongylodes Group",
+    "family": "十字花科",
+    "aliases": [
+      "苤蓝",
+      "擘蓝",
+      "结球茎甘蓝"
+    ],
+    "organ": "茎",
+    "part": "地上膨大的短茎",
+    "discovery": "苤蓝的圆球表面能直接长出一根根叶柄。",
+    "story": "课件的甘蓝家族图里，苤蓝和卷心菜都有个球。卷心菜的球一层层可以揭开，苤蓝的球却是实心的，叶子就着生在膨大的茎上。",
+    "tip": "找一颗尚未去叶的苤蓝，圈出不同高度的叶柄或叶痕。",
+    "related": [
+      "cabbage",
+      "turnip"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "44–47",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/kohlrabi.webp",
+    "topics": [
+      "十字花科"
+    ]
+  },
+  {
+    "id": "lettuce",
+    "name": "生菜",
+    "latin": "Lactuca sativa",
+    "family": "菊科",
+    "aliases": [
+      "叶用莴苣",
+      "球生菜",
+      "散叶生菜",
+      "罗马生菜",
+      "油麦菜",
+      "结球生菜"
+    ],
+    "organ": "叶",
+    "part": "叶用莴苣的嫩叶",
+    "discovery": "生菜和莴笋是同一种作物的两种收获方式。",
+    "story": "选叶用类型时，人们在意叶片是否柔嫩、是否结球，选茎用类型时则在意茎能长得多粗。课件中一排形状不同的生菜，展示了只选叶子也能产生的多样性。",
+    "tip": "并排放一片散叶生菜和一片球生菜，比较叶缘与主脉的弯曲方向。",
+    "related": [
+      "celtuce",
+      "garland"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "75、77–78",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/lettuce.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "celtuce",
+    "name": "莴笋",
+    "latin": "Lactuca sativa Stem Group",
+    "family": "菊科",
+    "aliases": [
+      "茎用莴苣",
+      "莴苣笋",
+      "青笋",
+      "莴苣茎"
+    ],
+    "organ": "茎",
+    "part": "肥厚多汁的地上茎",
+    "discovery": "莴笋削皮前表面的一道道痕迹，标出了叶子曾经生长的位置。",
+    "story": "从顶端一簇叶子往下看，莴笋的茎已经长得很粗。叶用莴苣和茎用莴苣的对照，把驯化中的一个问题摆到了案板上，人们究竟想把哪一部分养大？",
+    "tip": "从顶端叶柄往下追，找出最先脱落的几片叶子留下的痕迹。",
+    "related": [
+      "lettuce",
+      "kohlrabi"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "77–78",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/celtuce.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物四大发明",
+        "pages": "59",
+        "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+      }
+    ]
+  },
+  {
+    "id": "garland",
+    "name": "茼蒿",
+    "latin": "Glebionis coronaria",
+    "family": "菊科",
+    "aliases": [
+      "蓬蒿菜",
+      "春菊",
+      "皇帝菜",
+      "茼蒿菜"
+    ],
+    "organ": "叶",
+    "part": "嫩叶和嫩茎",
+    "discovery": "茼蒿的叶缘分成许多裂片，开花后还能看出它与菊花的关系。",
+    "story": "课件把茼蒿和莴苣列在菊科蔬菜一栏，并用萜类物质解释其中一些特别的香气。叶形与气味是两条线索，开花时许多小花聚成的头状花序又提供了第三条。",
+    "tip": "看叶片从外缘向中脉裂得有多深，比较一片茼蒿和一片生菜。",
+    "related": [
+      "lettuce",
+      "sunflower"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "75–77",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/garland.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "spinach",
+    "name": "菠菜",
+    "latin": "Spinacia oleracea",
+    "family": "苋科",
+    "aliases": [
+      "菠薐菜",
+      "赤根菜",
+      "菠菜叶"
+    ],
+    "organ": "叶",
+    "part": "叶片和叶柄",
+    "discovery": "菠菜叶呈绿色，叶片里却也藏着黄色的类胡萝卜素。",
+    "story": "第一讲按颜色把蔬菜摆在一起。绿色叶片中叶绿素的颜色很显眼，其他色素不容易单独看出来。由此再看一棵菠菜，叶面、叶柄和根颈的颜色差别就很有意思。",
+    "tip": "把一棵菠菜放在白纸上，从深绿的叶尖看到浅色叶柄和根颈，记录三处颜色。",
+    "related": [
+      "beet",
+      "bok-choy"
+    ],
+    "source": {
+      "title": "植物与食物",
+      "pages": "33–36",
+      "file": "1.2026舌尖第一讲-植物与食物.pdf"
+    },
+    "image": "/images/holiday-watercolor/spinach.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "mandarin",
+    "name": "橘",
+    "latin": "Citrus reticulata",
+    "family": "芸香科",
+    "aliases": [
+      "橘子",
+      "桔",
+      "桔子",
+      "宽皮柑橘",
+      "蜜橘",
+      "砂糖橘",
+      "沙糖桔",
+      "椪柑",
+      "芦柑",
+      "南丰蜜橘",
+      "温州蜜柑",
+      "蜜柑"
+    ],
+    "organ": "果实",
+    "part": "柑瓣内的汁胞，成熟果皮也可加工成陈皮",
+    "discovery": "一张橘子皮可以同时展示油胞和白色海绵层。",
+    "story": "剥橘子时先闻到的是外层油胞释放的香气。再看里面，一瓣瓣是分开的囊，细小的汁胞装着酸甜的果汁。果皮和果肉各自提供了一种风味。",
+    "tip": "举起一小片橘皮迎光看，比较有色外层的小点与白色内层的孔隙。",
+    "related": [
+      "orange",
+      "kumquat"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "5–9、61–62、68、85–86",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/mandarin.webp",
+    "keywords": [
+      "橘皮",
+      "陈皮",
+      "柑",
+      "桔皮",
+      "柑橘",
+      "柑果",
+      "宽皮橘",
+      "温州蜜橘"
+    ],
+    "topics": [
+      "柑橘家族",
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "香料植物",
+        "pages": "6、68",
+        "file": "11.第十二讲-香料植物.pdf"
+      }
+    ]
+  },
+  {
+    "id": "grapefruit",
+    "name": "葡萄柚",
+    "latin": "Citrus × paradisi",
+    "family": "芸香科",
+    "aliases": [
+      "西柚",
+      "红西柚",
+      "红心西柚",
+      "葡萄柚子"
+    ],
+    "organ": "果实",
+    "part": "柑果内的汁胞",
+    "discovery": "葡萄柚的家谱上，一边是柚，另一边是甜橙。",
+    "story": "课件的谱系图把柚和甜橙两条线连到葡萄柚。果肉的甜、酸和苦能同时出现，把这些感觉分开记录，比单用“像橙子”或“像柚子”更能说明它的特点。",
+    "tip": "将西柚与普通柚的切面并排，比较白色中果皮与整枚果实的比例。",
+    "related": [
+      "pomelo",
+      "orange"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "10–13、61–62、93",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/grapefruit.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "次生代谢",
+        "pages": "38",
+        "file": "14第八讲-次生代谢.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lemon",
+    "name": "柠檬",
+    "latin": "Citrus × limon",
+    "family": "芸香科",
+    "aliases": [
+      "黄柠檬",
+      "尤力克柠檬",
+      "安岳柠檬",
+      "柠檬果"
+    ],
+    "organ": "果实",
+    "part": "汁胞和富含芳香油的有色外果皮",
+    "discovery": "柠檬皮的清香和柠檬汁的酸味，藏在不同组织里。",
+    "story": "课件借尤力克柠檬讲酸橙和枸橼的杂交关系。切下薄薄一层黄皮，已经能闻到香气。向里要越过白色中果皮，才到富含有机酸的汁胞。",
+    "tip": "看一片横切柠檬，数一数汁囊，再沿外缘找油胞的位置。",
+    "related": [
+      "citron",
+      "lemongrass"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "24–25、61–62、68、85–86",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/lemon.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族",
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "kumquat",
+    "name": "金柑",
+    "latin": "Citrus japonica",
+    "family": "芸香科",
+    "aliases": [
+      "金桔",
+      "金橘",
+      "金枣",
+      "滑皮金柑",
+      "脆皮金桔"
+    ],
+    "organ": "果实",
+    "part": "常连果皮一起利用的柑果",
+    "discovery": "金柑的果皮也是品尝风味的重要部分。",
+    "story": "课件把普通金柑和滑皮类型并排展示，研究者追问的是果皮油胞怎样形成。油胞储存挥发性的芳香成分，改变它的发育，果面外观和吃到果皮时的感受都可能改变。",
+    "tip": "在相同侧光下看两枚金柑，比较果面小点的疏密和凹凸。",
+    "related": [
+      "mandarin",
+      "orange"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "5、68、103–104、107–108",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/kumquat.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族"
+    ]
+  },
+  {
+    "id": "citron",
+    "name": "枸橼",
+    "latin": "Citrus medica",
+    "family": "芸香科",
+    "aliases": [
+      "香橼",
+      "佛手",
+      "佛手柑",
+      "指状香橼",
+      "佛手香橼"
+    ],
+    "organ": "果实",
+    "part": "香气浓郁的厚果皮",
+    "discovery": "像手指一样分叉的佛手，是枸橼的一种特殊类型。",
+    "story": "一般柑果的心皮合在一起，佛手的各部分却能在果实远端分开，形成一束“手指”。普通枸橼还出现在柠檬的亲缘图上，帮助解释柑橘家族里复杂的杂交关系。",
+    "tip": "看佛手各指的基部在哪里相连，再和普通柠檬的果顶比较。",
+    "related": [
+      "lemon",
+      "kumquat"
+    ],
+    "source": {
+      "title": "舌尖上的柑橘",
+      "pages": "5、24–25",
+      "file": "10.舌尖上的柑橘.pdf"
+    },
+    "image": "/images/holiday-watercolor/citron.webp",
+    "keywords": [
+      "柑橘",
+      "柑果"
+    ],
+    "topics": [
+      "柑橘家族"
+    ]
+  },
+  {
+    "id": "coconut",
+    "name": "椰子",
+    "latin": "Cocos nucifera",
+    "family": "棕榈科",
+    "aliases": [
+      "椰",
+      "椰青",
+      "毛椰",
+      "椰肉",
+      "椰子水"
+    ],
+    "organ": "种子",
+    "part": "白色椰肉和椰子水都是胚乳",
+    "discovery": "同一颗椰子里，胚乳既能倒出来，又能用勺子刮下来。",
+    "story": "从外往内看，粗硬的椰棕纤维属于中果皮，坚硬的椰壳属于内果皮。壳内白色的椰肉是固态胚乳，中央的椰子水是液态胚乳。",
+    "tip": "找一张带外层纤维的整椰剖面，标出纤维、硬壳和白肉的边界。",
+    "related": [
+      "rice",
+      "peach"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "60、63",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/coconut.webp",
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "pineapple",
+    "name": "菠萝",
+    "latin": "Ananas comosus",
+    "family": "凤梨科",
+    "aliases": [
+      "凤梨",
+      "黄梨",
+      "金钻凤梨",
+      "菠萝果"
+    ],
+    "organ": "果实",
+    "part": "许多小果与花序轴等共同形成的聚花果",
+    "discovery": "菠萝表面的每一个“眼”，都能追溯到花序里的一朵花。",
+    "story": "许多花挤在同一根轴上，发育后相邻的果实和周围组织连在一起，形成整颗菠萝。课件把它和桑葚、无花果放在同一类，三者都从一整个花序发育而来。",
+    "tip": "沿菠萝表面的一条斜线追踪果眼，再从纵切面找出中央的轴。",
+    "related": [
+      "mulberry",
+      "raspberry"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "48",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/pineapple.webp",
+    "keywords": [
+      "聚花果",
+      "复果"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "strawberry",
+    "name": "草莓",
+    "latin": "Fragaria × ananassa",
+    "family": "蔷薇科",
+    "aliases": [
+      "洋莓",
+      "园艺草莓",
+      "凤梨草莓",
+      "士多啤梨"
+    ],
+    "organ": "果实",
+    "part": "膨大的花托及其表面的许多瘦果",
+    "discovery": "草莓表面那些小小的“籽”，每一粒其实都是一枚瘦果。",
+    "story": "一朵草莓花有许多离生的心皮，受粉后各自结成小果。红色多汁的底座是膨大的花托。和树莓并排看，同样是一朵花结出许多果，负责多汁口感的部位却不同。",
+    "tip": "用手机近拍表面，观察一枚小果怎样嵌进花托的凹窝里。",
+    "related": [
+      "raspberry",
+      "pineapple"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "48、99、102–103",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/strawberry.webp",
+    "keywords": [
+      "聚合果",
+      "花托"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "raspberry",
+    "name": "树莓",
+    "latin": "Rubus idaeus",
+    "family": "蔷薇科",
+    "aliases": [
+      "红树莓",
+      "覆盆子",
+      "红覆盆子"
+    ],
+    "organ": "果实",
+    "part": "聚在一起的许多小核果",
+    "discovery": "一颗红树莓上，每个鼓起来的小泡都是一枚小核果。",
+    "story": "课件从花的剖面画到果实的剖面。一朵树莓花有许多雌蕊，每个子房各自形成一个果实，成熟后小核果抱成一团。桑葚也有很多小颗粒，却来自许多朵花。",
+    "tip": "从果梗一端看红树莓的空腔，再数数外圈有多少小核果。",
+    "related": [
+      "strawberry",
+      "mulberry"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–97",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/raspberry.webp",
+    "keywords": [
+      "聚合果"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "苹果",
+    "latin": "Malus domestica",
+    "family": "蔷薇科",
+    "aliases": [
+      "栽培苹果",
+      "红富士",
+      "青苹果",
+      "富士苹果"
+    ],
+    "organ": "果实",
+    "part": "梨果中主要由花筒等组织发育的肉质部分",
+    "discovery": "把苹果横着切开，果心里常能找到一颗五角星。",
+    "story": "苹果花的子房与外围组织共同参与果实发育。成熟后，包着种子的果心和外面厚厚的果肉仍能分辨。植物学上苹果与梨都属于梨果。",
+    "tip": "对照横切和纵切两种切面，找一找五角星里的种子和果心边界。",
+    "related": [
+      "pear",
+      "hawthorn"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–98",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/apple.webp",
+    "keywords": [
+      "梨果"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "pear",
+    "name": "梨",
+    "latin": "Pyrus spp.",
+    "family": "蔷薇科",
+    "aliases": [
+      "梨子",
+      "砂梨",
+      "雪梨",
+      "鸭梨",
+      "香梨",
+      "白梨",
+      "丰水梨"
+    ],
+    "organ": "果实",
+    "part": "花筒等组织参与形成的肉质部分",
+    "discovery": "梨肉中细细的颗粒感，常来自成群的石细胞。",
+    "story": "梨和苹果的花与果实结构有许多相似之处。两者的花筒都参与长成果肉。梨肉里有些细胞形成特别厚而硬的细胞壁，即使周围组织柔软，它们仍能留下明显的颗粒感。",
+    "tip": "在一块梨的切面上比较靠近果心和外缘的组织，留意浅色小点。",
+    "related": [
+      "apple",
+      "peach"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "99、104–105",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/pear.webp",
+    "topics": [
+      "水果与坚果"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物四大发明",
+        "pages": "98",
+        "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+      }
+    ]
+  },
+  {
+    "id": "peach",
+    "name": "桃",
+    "latin": "Prunus persica",
+    "family": "蔷薇科",
+    "aliases": [
+      "桃子",
+      "毛桃",
+      "水蜜桃",
+      "油桃",
+      "蟠桃",
+      "黄桃"
+    ],
+    "organ": "果实",
+    "part": "核果肉质的中果皮",
+    "discovery": "桃核的硬壳也是果皮的一部分。",
+    "story": "桃的果皮分了工。外果皮是表面薄薄的一层，中果皮柔软多汁，内果皮在成熟时变得坚硬，把种子包在里面。平常丢掉的一枚桃核，其实包含两层不同来源的结构。",
+    "tip": "顺着桃子表面的纵沟观察，比较果肉和硬核相接处的纹路。",
+    "related": [
+      "plum",
+      "coconut"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–98",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/peach.webp",
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "plum",
+    "name": "李",
+    "latin": "Prunus salicina",
+    "family": "蔷薇科",
+    "aliases": [
+      "李子",
+      "中国李",
+      "青脆李",
+      "三华李",
+      "红李"
+    ],
+    "organ": "果实",
+    "part": "核果的中果皮",
+    "discovery": "一颗李子的中心通常只有一枚硬核，梨的果心却有几个种子室。",
+    "story": "桃、李、梅同属课上讲的核果。即便果面颜色、果实大小和果肉质地变化很大，里面仍有一层硬化的内果皮，可以用它来辨认果实类型。",
+    "tip": "把李子和桃的果核放在一起，比较表面沟纹与轮廓。",
+    "related": [
+      "peach",
+      "ume"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "96–98",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/plum.webp",
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "fig",
+    "name": "无花果",
+    "latin": "Ficus carica",
+    "family": "桑科",
+    "aliases": [
+      "无花果树",
+      "映日果",
+      "无花果干"
+    ],
+    "organ": "果实",
+    "part": "肉质花序托和内部的许多小果",
+    "discovery": "无花果的花开在向内包合的花序托里。",
+    "story": "幼小的无花果像一只口很小的袋子，内壁上密布小花。小花发育后，里面形成许多小果，外面的花序托也变得肥厚。课件把它列为聚花果。",
+    "tip": "纵切一枚无花果，找果顶的小孔，看看内部细小结构朝哪个方向排列。",
+    "related": [
+      "mulberry",
+      "pineapple"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "48",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/fig.webp",
+    "keywords": [
+      "聚花果",
+      "复果"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "mulberry",
+    "name": "桑葚",
+    "latin": "Morus alba",
+    "family": "桑科",
+    "aliases": [
+      "桑椹",
+      "桑果",
+      "桑",
+      "桑树",
+      "桑子"
+    ],
+    "organ": "果实",
+    "part": "许多小果及其肉质花被合成的聚花果",
+    "discovery": "一串桑葚由许多朵小花共同发育而来。",
+    "story": "花序上的小花紧紧挨在一起。结果时，围着各个小果的花被变得肥厚多汁，整条花序就成了我们看到的桑葚。和树莓相像的外表，背后却有不同的花朵数目。",
+    "tip": "看桑葚两端，沿中央的轴找出一粒粒小果排列的方向。",
+    "related": [
+      "raspberry",
+      "fig"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "48",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/mulberry.webp",
+    "keywords": [
+      "聚花果",
+      "复果"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "star-anise",
+    "name": "八角",
+    "latin": "Illicium verum",
+    "family": "五味子科",
+    "aliases": [
+      "大料",
+      "八角茴香",
+      "八角果"
+    ],
+    "organ": "果实",
+    "part": "聚合在一起的干燥蓇葖果",
+    "discovery": "八角的每一角都是一枚可以沿缝张开的小果。",
+    "story": "一朵花里的多个心皮各自发育，围成星形的聚合果。果壁中的挥发油含有茴香脑，让这一小枚香料在卤汁里很有存在感。",
+    "tip": "对着厨房里的成品大料数一数瓣，再找找开裂处露出的光亮种子。",
+    "related": [
+      "fennel",
+      "sichuan-pepper"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "8–11",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/star-anise.webp",
+    "keywords": [
+      "五香粉"
+    ],
+    "topics": [
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物四大发明",
+        "pages": "99",
+        "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+      }
+    ]
+  },
+  {
+    "id": "scallion",
+    "name": "葱",
+    "latin": "Allium fistulosum",
+    "family": "石蒜科",
+    "aliases": [
+      "大葱",
+      "香葱",
+      "小葱",
+      "青葱",
+      "葱白",
+      "葱叶"
+    ],
+    "organ": "叶",
+    "part": "中空的叶片和层层套叠的叶鞘",
+    "discovery": "一把葱花里的绿色小圈，来自中空的管状叶。",
+    "story": "葱白是叶鞘彼此套叠形成的假茎，往上逐渐过渡到绿色叶片。把这些部位连着看，就能理解为什么一根葱的上下两段切出来形状不同。",
+    "tip": "从葱绿向葱白依次观察三个横切面，看单个空腔何时变成多层套筒。",
+    "related": [
+      "chive",
+      "onion"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "19–23",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/scallion.webp",
+    "topics": [
+      "香料与香草",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "chive",
+    "name": "韭菜",
+    "latin": "Allium tuberosum",
+    "family": "石蒜科",
+    "aliases": [
+      "韭",
+      "韭黄",
+      "韭芽",
+      "韭菜花",
+      "韭薹",
+      "韭菜薹"
+    ],
+    "organ": "叶",
+    "part": "扁平叶片，嫩花葶和花蕾也可收获",
+    "discovery": "韭菜和韭黄的颜色差别，可以由一束光决定。",
+    "story": "遮光栽培时，嫩叶不能像正常见光的韭菜那样积累叶绿素，长成浅黄色。课件从古代冬季囤根讲起，展示人们怎样利用植物的生长反应改变菜的外观。",
+    "tip": "把韭菜和葱各取一段，看切口是扁的还是空心的。",
+    "related": [
+      "scallion",
+      "garlic"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "24–31",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/chive.webp",
+    "topics": [
+      "香料与香草",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "prickly-ash",
+    "name": "食茱萸",
+    "latin": "Zanthoxylum ailanthoides",
+    "family": "芸香科",
+    "aliases": [
+      "椿叶花椒",
+      "食用茱萸"
+    ],
+    "organ": "果实",
+    "part": "用作辛香调料的果实",
+    "discovery": "辣椒传入以前，古人已经能用本土植物给羹汤添上辛味。",
+    "story": "课上借重阳诗句引出名字里都有“茱萸”的几种植物。食茱萸和花椒同属，古代有取果实调味的记录。吴茱萸、山茱萸和食茱萸各有所指，读到古名还要辨物。",
+    "tip": "翻到课件的茱萸对照页，比较复叶上的小叶数量和果序形态。",
+    "related": [
+      "sichuan-pepper",
+      "chili"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "32–35",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/prickly-ash.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "garlic",
+    "name": "大蒜",
+    "latin": "Allium sativum",
+    "family": "石蒜科",
+    "aliases": [
+      "蒜",
+      "蒜头",
+      "蒜瓣",
+      "独头蒜",
+      "青蒜",
+      "蒜苗",
+      "蒜薹",
+      "蒜苔"
+    ],
+    "organ": "茎",
+    "part": "由短缩茎和多个侧芽组成的复合鳞茎",
+    "discovery": "完整蒜瓣和刚拍碎的蒜末，气味强度相差很大。",
+    "story": "细胞完好时，蒜氨酸与蒜氨酸酶分处不同位置。切碎后两者接触，生成大蒜素等带来强烈气味的成分。同一株蒜还能提供青蒜叶和抽出的蒜薹。",
+    "tip": "拆开一头蒜，看各瓣怎样围在短茎上，再比较蒜瓣和洋葱的层次。",
+    "related": [
+      "onion",
+      "chive"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "36–42",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/garlic.webp",
+    "keywords": [
+      "蒜氨酸",
+      "大蒜素"
+    ],
+    "topics": [
+      "香料与香草",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "coriander",
+    "name": "香菜",
+    "latin": "Coriandrum sativum",
+    "family": "伞形科",
+    "aliases": [
+      "芫荽",
+      "香荽",
+      "胡荽",
+      "莞荽"
+    ],
+    "organ": "叶",
+    "part": "嫩叶和叶柄，干燥果实也作香料",
+    "discovery": "有人闻到清香，有人联想到肥皂，同一把香菜能得到相反评价。",
+    "story": "课件用嗅觉受体基因 OR6A2 附近的遗传差异解释部分人对醛类气味的敏感。气味偏好还有经验的影响。香料架上的芫荽籽则是这种植物的干燥果实。",
+    "tip": "比较近基部较宽的裂叶和上部细裂的叶，再看圆粒状的芫荽果。",
+    "related": [
+      "parsley",
+      "dill"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、45–47",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/coriander.webp",
+    "keywords": [
+      "芫荽籽",
+      "香菜籽",
+      "芫荽子",
+      "OR6A2"
+    ],
+    "topics": [
+      "香料与香草",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "lemongrass",
+    "name": "香茅",
+    "latin": "Cymbopogon citratus",
+    "family": "禾本科",
+    "aliases": [
+      "柠檬草",
+      "柠檬香茅",
+      "西印度柠檬草",
+      "香茅草"
+    ],
+    "organ": "叶",
+    "part": "叶片和基部层叠的叶鞘",
+    "discovery": "冬阴功汤里的柠檬香，有一部分来自一株草。",
+    "story": "香茅和水稻是禾本科的亲戚，叶片狭长，叶脉大致平行。嫩叶和叶鞘里含有散发柠檬气息的挥发油，这种香气让它走进汤菜和咖喱。",
+    "tip": "看香茅基部的切面，再把长叶的叶脉和柠檬叶的网状脉比较。",
+    "related": [
+      "lemon",
+      "rice"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "48–50",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/lemongrass.webp",
+    "keywords": [
+      "冬阴功"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "parsley",
+    "name": "欧芹",
+    "latin": "Petroselinum crispum",
+    "family": "伞形科",
+    "aliases": [
+      "洋香菜",
+      "荷兰芹",
+      "法香",
+      "番芫荽",
+      "巴西里"
+    ],
+    "organ": "叶",
+    "part": "嫩叶和叶柄",
+    "discovery": "西餐里卷曲成小团的绿色配叶，可能和香菜同属伞形科。",
+    "story": "课件用法式焗蜗牛举例，黄油、大蒜和欧芹共同构成香气。欧芹有卷叶和较平展的类型，只凭叶片是不是卷曲，很容易漏掉后者。",
+    "tip": "把平叶欧芹和香菜摆在一起，比较小叶轮廓和叶缘尖钝。",
+    "related": [
+      "coriander",
+      "garlic"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "51–53",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/parsley.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "saffron",
+    "name": "藏红花",
+    "latin": "Crocus sativus",
+    "family": "鸢尾科",
+    "aliases": [
+      "番红花",
+      "西红花",
+      "萨夫兰",
+      "藏红花丝"
+    ],
+    "organ": "花",
+    "part": "雌蕊顶端干燥的红色柱头分枝",
+    "discovery": "一朵番红花只能提供三条红色柱头分枝。",
+    "story": "课件里的西班牙海鲜饭用它着色和增香。每朵花都要从紫色花被中取出极少的红色部分，再经过干燥，许多朵花的收获才能装进一个小瓶。",
+    "tip": "在花的正面图里区分黄色花药和红色柱头，数一数红色分枝。",
+    "related": [
+      "clove",
+      "turmeric",
+      "gardenia"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "54–55",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/saffron.webp",
+    "keywords": [
+      "柱头"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "basil",
+    "name": "罗勒",
+    "latin": "Ocimum basilicum",
+    "family": "唇形科",
+    "aliases": [
+      "九层塔",
+      "甜罗勒",
+      "金不换",
+      "圣约瑟夫草",
+      "罗勒叶"
+    ],
+    "organ": "叶",
+    "part": "带芳香的嫩叶和梢尖",
+    "discovery": "意大利青酱和台湾三杯鸡，可以分享同一种香草。",
+    "story": "青酱把罗勒叶、松子和橄榄油一起研碎，三杯鸡常在起锅前放入九层塔。两种做法分别让人留意叶片破碎和短时受热怎样改变香气。",
+    "tip": "看每一节上两片叶子的相对位置，比较罗勒和薄荷的叶缘。",
+    "related": [
+      "mint",
+      "oregano"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "56–58",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/basil.webp",
+    "keywords": [
+      "青酱"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "black-pepper",
+    "name": "黑胡椒",
+    "latin": "Piper nigrum",
+    "family": "胡椒科",
+    "aliases": [
+      "胡椒",
+      "胡椒粒",
+      "黑胡椒粒",
+      "白胡椒",
+      "绿胡椒"
+    ],
+    "organ": "果实",
+    "part": "干燥核果，白胡椒加工时去掉外层果肉",
+    "discovery": "黑胡椒和白胡椒可以长在同一条藤上。",
+    "story": "采收成熟度和果皮处理方法影响胡椒粒的外观。保留果皮干燥会形成黑色皱纹，去掉外层的胡椒颜色较浅。课件借这串小果讲到了印度洋的香料贸易。",
+    "tip": "把黑、白胡椒粒放在同一光线下，比较表面褶皱和颜色。",
+    "related": [
+      "long-pepper",
+      "cubeb"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "59–63",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/black-pepper.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "cinnamon",
+    "name": "肉桂",
+    "latin": "Cinnamomum cassia",
+    "family": "樟科",
+    "aliases": [
+      "桂皮",
+      "官桂",
+      "中国肉桂",
+      "桂心"
+    ],
+    "organ": "树皮",
+    "part": "枝干上剥取并干燥的树皮",
+    "discovery": "一小卷桂皮保存着树皮原来的层次。",
+    "story": "课件对照了较厚、气味浓的中国肉桂和较薄的锡兰肉桂。薄薄的树皮可以在干燥时向内卷起，香料的形状也就记录了它来自哪个部位。",
+    "tip": "从桂皮卷的一端看层数和厚度，再和一片平展的香叶比较。",
+    "related": [
+      "bay",
+      "star-anise"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "59、64、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/cinnamon.webp",
+    "keywords": [
+      "五香粉"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "cumin",
+    "name": "孜然",
+    "latin": "Cuminum cyminum",
+    "family": "伞形科",
+    "aliases": [
+      "孜然芹",
+      "枯茗",
+      "安息茴香",
+      "孜然粒"
+    ],
+    "organ": "果实",
+    "part": "干燥的双悬果及分果",
+    "discovery": "孜然粒表面一道道纵棱，是辨认这类小果的线索。",
+    "story": "香料表把孜然、小茴香和葛缕子分开列出。它们都是伞形科植物，成熟果实能分成两个小分果。厨房里叫作“籽”的小粒里，常常还带着果皮。",
+    "tip": "将孜然与小茴香并排拍一张近照，比较长度、弯曲度和纵棱颜色。",
+    "related": [
+      "fennel",
+      "caraway"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/cumin.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "clove",
+    "name": "丁香",
+    "latin": "Syzygium aromaticum",
+    "family": "桃金娘科",
+    "aliases": [
+      "公丁香",
+      "香丁香",
+      "丁香花蕾",
+      "丁子香"
+    ],
+    "organ": "花",
+    "part": "尚未开放的干燥花蕾",
+    "discovery": "香料丁香像一枚小钉子，圆头里包着还没展开的花瓣。",
+    "story": "五香粉和咖喱都可能用到丁香。采购时看到的褐色小钉，来自桃金娘科的热带树木。校园里开紫花的木犀科丁香与它只是中文名字相同。",
+    "tip": "从侧面看顶端的花萼裂片，再对照藏红花只取柱头的做法。",
+    "related": [
+      "saffron",
+      "allspice"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、66、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/clove.webp",
+    "keywords": [
+      "五香粉"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "lotus",
+    "name": "莲藕",
+    "latin": "Nelumbo nucifera",
+    "family": "莲科",
+    "aliases": [
+      "藕",
+      "莲",
+      "荷花",
+      "荷",
+      "藕带"
+    ],
+    "organ": "茎",
+    "part": "莲膨大的地下根状茎",
+    "discovery": "藕片上成圈的大孔，是茎内通气组织的通道。",
+    "story": "藕埋在水下泥中，藕节处能生根、长芽，两节之间是膨大的节间。沿着藕的长度看，通气孔贯穿节间，水生环境在这根茎的内部留下了形态线索。",
+    "tip": "把相邻两片藕的切口对齐，看看哪些孔能连成同一条通道。",
+    "related": [
+      "ginger",
+      "water-chestnut"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "47、58–59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/lotus.webp",
+    "keywords": [
+      "莲子",
+      "莲蓬"
+    ],
+    "topics": [
+      "蔬菜与藻类"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "48",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "asparagus",
+    "name": "芦笋",
+    "latin": "Asparagus officinalis",
+    "family": "天门冬科",
+    "aliases": [
+      "石刁柏",
+      "绿芦笋",
+      "白芦笋"
+    ],
+    "organ": "茎",
+    "part": "刚从地下抽出的嫩茎",
+    "discovery": "芦笋顶端紧闭的小鳞片下面，藏着还没舒展开的分枝。",
+    "story": "竹笋和芦笋都在新梢幼嫩时采收。芦笋嫩茎上沿途有一枚枚鳞片状的叶，节间逐渐拉长。避光生长的嫩梢还能保持浅色，形成白芦笋。",
+    "tip": "沿一根芦笋从顶端看到基部，比较相邻鳞片之间的距离。",
+    "related": [
+      "bamboo",
+      "chive"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "47、59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/asparagus.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "taro",
+    "name": "芋头",
+    "latin": "Colocasia esculenta",
+    "family": "天南星科",
+    "aliases": [
+      "芋",
+      "芋艿",
+      "香芋",
+      "毛芋",
+      "子芋",
+      "母芋",
+      "蹲鸱"
+    ],
+    "organ": "茎",
+    "part": "植株基部膨大的球茎",
+    "discovery": "一窝芋头里，最大的母芋和旁边的子芋可以用芽的位置来解释。",
+    "story": "课件画出了芋的短缩茎怎样积累养分长成母芋。旁边的腋芽继续生长，形成一圈大小不一的子芋。外面一圈圈叶痕也是球茎的线索。",
+    "tip": "看带皮芋头上的环纹，找一找子芋从母芋脱离后留下的痕迹。",
+    "related": [
+      "water-chestnut",
+      "potato"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "57–59",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/taro.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "water-chestnut",
+    "name": "荸荠",
+    "latin": "Eleocharis dulcis",
+    "family": "莎草科",
+    "aliases": [
+      "马蹄",
+      "地栗",
+      "水栗",
+      "乌芋"
+    ],
+    "organ": "茎",
+    "part": "地下匍匐茎末端的球茎",
+    "discovery": "荸荠头顶的小尖角，是一个芽。",
+    "story": "课件把荸荠和莲藕一起列在茎类食物中。莲藕把横走的多个节间养粗，荸荠则在细长地下茎末端形成一枚扁圆球茎，里面是紧实的白色组织。",
+    "tip": "把完整荸荠的芽端朝上，看表面有没有围成圈的鳞叶痕。",
+    "related": [
+      "taro",
+      "lotus"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "47、58–59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/water-chestnut.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "onion",
+    "name": "洋葱",
+    "latin": "Allium cepa",
+    "family": "石蒜科",
+    "aliases": [
+      "圆葱",
+      "洋葱头",
+      "红洋葱",
+      "紫洋葱",
+      "黄洋葱",
+      "白洋葱"
+    ],
+    "organ": "叶",
+    "part": "鳞茎中的肉质鳞叶和肥厚叶基",
+    "discovery": "洋葱圈一层套一层，真正的茎却只占底部很短的一段。",
+    "story": "课上把鳞茎列为变态茎。纵切洋葱，会发现底部有个扁平的茎盘，储存养分的叶层都着生在它上面。图鉴按实际吃得最多的部分归入叶类。",
+    "tip": "纵看洋葱底部的根和茎盘，再横看一圈圈相互套叠的叶基。",
+    "related": [
+      "lily",
+      "garlic"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "58–59",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/onion.webp",
+    "topics": [
+      "蔬菜与藻类",
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "55–56",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lily",
+    "name": "百合",
+    "latin": "Lilium spp.",
+    "family": "百合科",
+    "aliases": [
+      "食用百合",
+      "兰州百合",
+      "鲜百合",
+      "百合干",
+      "百合鳞片"
+    ],
+    "organ": "叶",
+    "part": "食用百合鳞茎上的肉质鳞叶",
+    "discovery": "一瓣鲜百合是储存养分的一片鳞叶。",
+    "story": "食用百合的鳞茎由许多肉质鳞片围着短茎叠合。洋葱的鳞叶能围成近乎完整的圈，百合的鳞片则像瓦片一样彼此覆盖，拆开后仍能保持单瓣轮廓。",
+    "tip": "看完整食用百合的外层，找一片鳞叶的宽基部和尖顶。",
+    "related": [
+      "onion",
+      "garlic"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "53–54",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/lily.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "cassava",
+    "name": "木薯",
+    "latin": "Manihot esculenta",
+    "family": "大戟科",
+    "aliases": [
+      "树薯",
+      "木番薯",
+      "木薯根",
+      "树薯根"
+    ],
+    "organ": "根",
+    "part": "贮藏淀粉的块根",
+    "discovery": "珍珠奶茶配料表上的木薯淀粉，来自一条膨大的根。",
+    "story": "课件把木薯与甘薯列入根类农产品。它们都能把光合作用制造的有机物运到地下，再把大量淀粉存在根内。马铃薯也储存淀粉，器官来源却是茎。",
+    "tip": "看木薯和马铃薯的照片，找找表面有没有成组排列的芽眼。",
+    "related": [
+      "sweet-potato",
+      "potato"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "38、45–46",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/cassava.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "yam",
+    "name": "山药",
+    "latin": "Dioscorea polystachya",
+    "family": "薯蓣科",
+    "aliases": [
+      "薯蓣",
+      "淮山",
+      "淮山药",
+      "铁棍山药",
+      "怀山药"
+    ],
+    "organ": "茎",
+    "part": "长入土中的贮藏块茎",
+    "discovery": "山药的藤上还能长出一粒粒小“山药”。",
+    "story": "课件按地下收获物把山药和多种根菜放在一起。查植物志时会看到，薯蓣的地下部分记作块茎，叶腋里还可以形成珠芽，俗称山药豆。生长的位置与器官名称要分开看。",
+    "tip": "对照地下长条状的山药和叶腋珠芽的照片，记录两者与藤蔓相接的位置。",
+    "related": [
+      "potato",
+      "sweet-potato"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "45–47",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/yam.webp",
+    "keywords": [
+      "山药豆",
+      "珠芽",
+      "块茎"
+    ],
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "beet",
+    "name": "甜菜",
+    "latin": "Beta vulgaris",
+    "family": "苋科",
+    "aliases": [
+      "甜菜根",
+      "红菜头",
+      "红甜菜",
+      "糖用甜菜",
+      "糖萝卜",
+      "红菜根"
+    ],
+    "organ": "根",
+    "part": "膨大的主根及下胚轴",
+    "discovery": "蔗糖也可以从一株甜菜的地下部分取得。",
+    "story": "甘蔗把糖存进地上的茎，糖用甜菜则把糖积在地下。菜市常见的红菜头和制糖用的浅色甜菜属于不同栽培类型，颜色和含糖量是两条选择方向。",
+    "tip": "横看一片红菜头，找一找深浅相间的环纹，再对照甘蔗上的节。",
+    "related": [
+      "sugarcane",
+      "spinach"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "38、45–46",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/beet.webp",
+    "topics": [
+      "蔬菜与藻类",
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "jicama",
+    "name": "凉薯",
+    "latin": "Pachyrhizus erosus",
+    "family": "豆科",
+    "aliases": [
+      "豆薯",
+      "沙葛",
+      "凉瓜薯"
+    ],
+    "organ": "根",
+    "part": "膨大多汁的块根",
+    "discovery": "凉薯属于豆科，菜摊上常见的却是它长在地下的贮藏根。",
+    "story": "课件把凉薯排在萝卜、木薯和甜菜旁边。改按科分类，它又会和大豆、豌豆站到一起。餐桌按收获部位分组，分类学追踪的则是亲缘关系。",
+    "tip": "看它上端的茎基和下端渐细的根尖，再与一荚豌豆比较。",
+    "related": [
+      "soybean",
+      "turnip"
+    ],
+    "source": {
+      "title": "植物四大发明",
+      "pages": "38、46",
+      "file": "2.2026舌尖第二讲-植物四大发明.pdf"
+    },
+    "image": "/images/holiday-watercolor/jicama.webp",
+    "keywords": [
+      "地瓜"
+    ],
+    "topics": [
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "kelp",
+    "name": "海带",
+    "latin": "Saccharina japonica",
+    "family": "海带科",
+    "aliases": [
+      "海带丝",
+      "海带结",
+      "海带苗"
+    ],
+    "organ": "藻体",
+    "part": "大型褐藻的带片等部分",
+    "discovery": "海带像一条很长的叶子，却没有陆生植物那样的根、茎、叶。",
+    "story": "植物分类课把海带作为大型褐藻介绍。它有扁平的带片、较短的带柄和抓牢基质的固着器。形状像根的部分主要承担固定作用，不能因为外形相似就当作真正的根。",
+    "tip": "看课件中的整株海带，从带片向下找带柄和分叉的固着器。",
+    "related": [
+      "lotus",
+      "spinach",
+      "wild-rice"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "24–26",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/kelp.webp",
+    "topics": [
+      "蔬菜与藻类"
+    ],
+    "keywords": [
+      "褐藻",
+      "固着器"
+    ]
+  },
+  {
+    "id": "ginkgo",
+    "name": "银杏",
+    "latin": "Ginkgo biloba",
+    "family": "银杏科",
+    "aliases": [
+      "白果",
+      "银杏树",
+      "公孙树",
+      "银杏种子"
+    ],
+    "organ": "种子",
+    "part": "俗称白果的种子，去壳后为种仁",
+    "discovery": "白果这个名字里有“果”，银杏却是裸子植物。",
+    "story": "银杏的胚珠没有被子房包住，形成种子后也没有由子房发育成的果皮。外面肉质的一层属于种皮。再看扇形叶片，叶脉不断一分为二，也是它醒目的特征。",
+    "tip": "把银杏落叶对着光，从叶柄开始追一条叶脉，数数它分叉了几次。",
+    "related": [
+      "chestnut",
+      "peach"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "38–40、44–45",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/ginkgo.webp",
+    "keywords": [
+      "裸子植物",
+      "雌雄异株"
+    ],
+    "topics": [
+      "水果与坚果"
+    ]
+  },
+  {
+    "id": "tea",
+    "name": "茶树",
+    "latin": "Camellia sinensis",
+    "family": "山茶科",
+    "aliases": [
+      "茶",
+      "茶叶",
+      "茶芽",
+      "绿茶",
+      "红茶",
+      "乌龙茶"
+    ],
+    "organ": "叶",
+    "part": "嫩芽和嫩叶",
+    "discovery": "茶和葡萄酒的“涩”，可以从一类共同的植物成分谈起。",
+    "story": "次生代谢课把茶和红葡萄酒放在一起讲单宁。多酚与口腔中的蛋白质相互作用，会产生发紧、发干的感觉。描述一杯茶时，苦和涩值得分开记录。",
+    "tip": "展开泡过的茶叶，找出芽、第一片嫩叶和较大的叶片，观察叶缘细齿。",
+    "related": [
+      "grape",
+      "coffee"
+    ],
+    "source": {
+      "title": "次生代谢",
+      "pages": "27、32、35–36",
+      "file": "14第八讲-次生代谢.pdf"
+    },
+    "image": "/images/holiday-watercolor/tea.webp",
+    "keywords": [
+      "茶多酚",
+      "单宁",
+      "咖啡因"
+    ],
+    "topics": [
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": "咖啡树",
+    "latin": "Coffea spp.",
+    "family": "茜草科",
+    "aliases": [
+      "咖啡",
+      "咖啡豆",
+      "小粒咖啡",
+      "阿拉比卡咖啡",
+      "咖啡果"
+    ],
+    "organ": "种子",
+    "part": "咖啡果内的种子，主要利用胚乳",
+    "discovery": "一粒咖啡豆原先藏在肉质果实里，常与另一粒平面相对。",
+    "story": "我们习惯用“豆”给它命名，咖啡树其实属于茜草科。课件把咖啡因放进生物碱一节，又在巧克力中引出可可碱。两杯饮料由此在化学结构上有了联系。",
+    "tip": "找一粒完整咖啡豆，比较平面上的沟和另一侧的弧面。",
+    "related": [
+      "cacao",
+      "tea"
+    ],
+    "source": {
+      "title": "次生代谢",
+      "pages": "9–10、26–27",
+      "file": "14第八讲-次生代谢.pdf"
+    },
+    "image": "/images/holiday-watercolor/coffee.webp",
+    "keywords": [
+      "咖啡因",
+      "咖啡碱"
+    ],
+    "topics": [
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "cacao",
+    "name": "可可树",
+    "latin": "Theobroma cacao",
+    "family": "锦葵科",
+    "aliases": [
+      "可可",
+      "可可豆",
+      "可可果",
+      "可可籽"
+    ],
+    "organ": "种子",
+    "part": "果实内包着白色果肉的种子",
+    "discovery": "巧克力的起点，是一排排裹着白色果肉的可可豆。",
+    "story": "剖开有纵棱的可可果，先看到的是浅色果肉。里面的种子经过加工，才有熟悉的可可香。次生代谢课提到的可可碱，是巧克力苦味的来源之一。",
+    "tip": "对着果实剖面，依次找到厚果壁、白色果肉和里面的种子。",
+    "related": [
+      "coffee",
+      "nutmeg"
+    ],
+    "source": {
+      "title": "次生代谢",
+      "pages": "7–10",
+      "file": "14第八讲-次生代谢.pdf"
+    },
+    "image": "/images/holiday-watercolor/cacao.webp",
+    "keywords": [
+      "巧克力",
+      "可可碱"
+    ],
+    "topics": [
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "mint",
+    "name": "薄荷",
+    "latin": "Mentha spp.",
+    "family": "唇形科",
+    "aliases": [
+      "薄荷叶",
+      "留兰香",
+      "胡椒薄荷",
+      "绿薄荷"
+    ],
+    "organ": "叶",
+    "part": "带芳香的叶片和嫩梢",
+    "discovery": "薄荷的清凉感，给香草多添了一个温度维度。",
+    "story": "在常见香料表里，薄荷与迷迭香、鼠尾草并排出现。它们同属唇形科，叶片的轮廓却从宽阔带齿到细长如针各不相同。薄荷属内的不同种类，香气也有差别。",
+    "tip": "观察同一节上的一对叶子，再看上下两对叶子的方向是否交错。",
+    "related": [
+      "basil",
+      "rosemary"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/mint.webp",
+    "keywords": [
+      "香草"
+    ],
+    "topics": [
+      "香料与香草",
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "cardamom",
+    "name": "白豆蔻",
+    "latin": "Wurfbainia spp.",
+    "family": "姜科",
+    "aliases": [
+      "白蔻",
+      "白蔻仁",
+      "白豆蔻仁"
+    ],
+    "organ": "果实",
+    "part": "带壳的蒴果和其中成团的芳香种子",
+    "discovery": "白豆蔻外壳颜色浅，里面藏着许多深色的小种子。",
+    "story": "香料图里白豆蔻与肉豆蔻名字相近。白豆蔻属于姜科，完整的一粒可以分出果壳和多枚种子，厨房里的肉豆蔻则通常是一颗硕大的种仁。",
+    "tip": "从果壳外面的纵棱往内看，数一数种子分成几团。",
+    "related": [
+      "nutmeg",
+      "amomum"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/cardamom.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "nutmeg",
+    "name": "肉豆蔻",
+    "latin": "Myristica fragrans",
+    "family": "肉豆蔻科",
+    "aliases": [
+      "肉蔻",
+      "玉果",
+      "肉豆蔻仁",
+      "肉果"
+    ],
+    "organ": "种子",
+    "part": "干燥的种仁",
+    "discovery": "肉豆蔻剖面常有大理石一样的深浅花纹。",
+    "story": "课件把它列进咖喱用料，次生代谢课又用肉豆蔻引出肉豆蔻醚。认香料时可以先看整体，一颗带纹理的种仁与一荚许多小籽的白豆蔻差异很大。",
+    "tip": "看切开的肉豆蔻，追踪一条从边缘向中央延伸的深色纹路。",
+    "related": [
+      "cardamom",
+      "cinnamon"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、66",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/nutmeg.webp",
+    "topics": [
+      "香料与香草",
+      "饮品与风味"
+    ],
+    "additionalSources": [
+      {
+        "title": "次生代谢",
+        "pages": "37",
+        "file": "14第八讲-次生代谢.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bay",
+    "name": "月桂",
+    "latin": "Laurus nobilis",
+    "family": "樟科",
+    "aliases": [
+      "香叶",
+      "月桂叶",
+      "香月桂"
+    ],
+    "organ": "叶",
+    "part": "常用干燥的叶片",
+    "discovery": "炖锅里的香叶保留着一整张叶片的脉络。",
+    "story": "香料表里的 Bay leaf 通常指月桂叶。它和肉桂都属于樟科，一种收叶，一种剥取树皮。同样放在卤料包里，器官的差别依旧十分清楚。",
+    "tip": "把一片香叶放到透光处，沿着中脉找左右伸出的侧脉。",
+    "related": [
+      "cinnamon",
+      "litsea"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、64",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/bay.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "allspice",
+    "name": "多香果",
+    "latin": "Pimenta dioica",
+    "family": "桃金娘科",
+    "aliases": [
+      "众香子",
+      "牙买加胡椒",
+      "百味胡椒"
+    ],
+    "organ": "果实",
+    "part": "未完全成熟时采收的干果",
+    "discovery": "多香果是一种植物的果实，名字里的“多”说的是香气。",
+    "story": "香料表中的 Allspice 自带让人联想到丁香、肉桂和肉豆蔻的气息。对照课件里的五香粉，后者才是把多种原料调配到一起的复合调味料。",
+    "tip": "放大果实顶端的小冠状结构，再和丁香的花蕾对比。",
+    "related": [
+      "clove",
+      "black-pepper"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/allspice.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "thyme",
+    "name": "百里香",
+    "latin": "Thymus vulgaris",
+    "family": "唇形科",
+    "aliases": [
+      "普通百里香",
+      "麝香草",
+      "法式百里香",
+      "花园百里香"
+    ],
+    "organ": "叶",
+    "part": "细小的叶和带叶嫩枝",
+    "discovery": "一根百里香小枝上，叶片常常两两相对。",
+    "story": "常见香草中，百里香的小叶贴着细枝排列。与同科的罗勒对照，两者叶片大小相差很远，却能找到相似的对生排列。",
+    "tip": "任选连续三个茎节，观察上下两对叶片展开的方向。",
+    "related": [
+      "oregano",
+      "rosemary"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/thyme.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "gardenia",
+    "name": "栀子",
+    "latin": "Gardenia jasminoides",
+    "family": "茜草科",
+    "aliases": [
+      "黄栀子",
+      "山栀子",
+      "栀子果",
+      "栀子花"
+    ],
+    "organ": "果实",
+    "part": "用于着色的成熟果实",
+    "discovery": "白色的栀子花谢后，枝上能结出带纵棱的橙黄色果实。",
+    "story": "香料表里的黄栀子关注的是果实。它能为食品提供黄色，和同样用于着色的姜黄、藏红花放在一起看，三种颜色分别来自果实、地下茎和花。",
+    "tip": "从果柄一端沿纵棱看到另一端，找一找宿存的萼片。",
+    "related": [
+      "turmeric",
+      "saffron"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/gardenia.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "licorice",
+    "name": "甘草",
+    "latin": "Glycyrrhiza uralensis",
+    "family": "豆科",
+    "aliases": [
+      "乌拉尔甘草",
+      "甘草片",
+      "甘草根"
+    ],
+    "organ": "根",
+    "part": "干燥的根和根状茎",
+    "discovery": "卤料包里带甜味的甘草片，和黄豆是同科亲戚。",
+    "story": "植物分类课将甘草放在豆科的例子里，香料课又把它放入五香粉的配方。一个名字在两张表里承担不同角色，一边讲亲缘，一边讲风味。",
+    "tip": "看甘草片上颜色较深的外皮和内部放射状的纹理。",
+    "related": [
+      "jicama",
+      "star-anise",
+      "angelica"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/licorice.webp",
+    "topics": [
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "植物分类",
+        "pages": "91",
+        "file": "4.植物分类-舌尖第四讲.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fennel",
+    "name": "茴香",
+    "latin": "Foeniculum vulgare",
+    "family": "伞形科",
+    "aliases": [
+      "小茴香",
+      "茴香菜",
+      "茴香籽",
+      "茴香苗"
+    ],
+    "organ": "果实",
+    "part": "香料常用干果，嫩茎叶也可作蔬菜",
+    "discovery": "饺子馅里的细绿叶和卤料包里的小茴香，可以来自同一株植物。",
+    "story": "茴香把叶片分成许多细丝。开花结实后，收获的长圆小果带着明显的棱。它与八角都能呈现茴香样气息，果实结构却很不同。",
+    "tip": "把茴香苗的叶片平摊在白纸上，再比较小茴香果和八角的一瓣。",
+    "related": [
+      "star-anise",
+      "dill"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、66、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/fennel.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "litsea",
+    "name": "山胡椒",
+    "latin": "Litsea cubeba",
+    "family": "樟科",
+    "aliases": [
+      "山鸡椒",
+      "木姜子",
+      "山苍子",
+      "山苍籽"
+    ],
+    "organ": "果实",
+    "part": "芳香的小果实",
+    "discovery": "有些地区叫作山胡椒的木姜子，和月桂、肉桂是亲戚。",
+    "story": "按课件中的 Mountain litsea，这里收录樟科的山鸡椒。小果有近似柠檬的清香。“胡椒”二字描述了它在厨房中的角色，真正的胡椒属植物另有家谱。",
+    "tip": "对照木姜子短枝上的果实和黑胡椒下垂的果穗，看果实怎样着生。",
+    "related": [
+      "cubeb",
+      "black-pepper"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/litsea.webp",
+    "keywords": [
+      "荜澄茄",
+      "毕澄茄"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "oregano",
+    "name": "牛至",
+    "latin": "Origanum vulgare",
+    "family": "唇形科",
+    "aliases": [
+      "披萨草",
+      "牛至叶",
+      "奥勒冈草",
+      "俄勒冈草"
+    ],
+    "organ": "叶",
+    "part": "带芳香的叶片和嫩梢",
+    "discovery": "披萨上零散的干香草碎，原来成对长在枝条上。",
+    "story": "牛至和百里香经常同列在西式香草表里。把完整小枝放在一起看，牛至的叶身通常更宽，叶片有明显的卵形轮廓，干燥揉碎后这些线索就容易消失。",
+    "tip": "对比牛至与百里香的叶宽，再找每一对叶片下方的茎节。",
+    "related": [
+      "thyme",
+      "basil"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/oregano.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "dill",
+    "name": "莳萝",
+    "latin": "Anethum graveolens",
+    "family": "伞形科",
+    "aliases": [
+      "刁草",
+      "洋茴香",
+      "莳萝叶",
+      "莳萝籽"
+    ],
+    "organ": "叶",
+    "part": "细裂的嫩叶和芳香果实",
+    "discovery": "莳萝羽毛般的绿色部分，是一片叶子分出的许多细裂片。",
+    "story": "莳萝与茴香都能长出黄色的伞形花序。若只拍下一绺细叶，两者很难区分，成熟果实则多了一条线索，莳萝的果实扁平，边缘还有薄翅。",
+    "tip": "沿一束细丝向下追，看看它们在哪里汇回同一根叶轴。",
+    "related": [
+      "fennel",
+      "coriander"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/dill.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "caraway",
+    "name": "葛缕子",
+    "latin": "Carum carvi",
+    "family": "伞形科",
+    "aliases": [
+      "葛缕籽",
+      "藏茴香",
+      "凯莉茴香",
+      "葛缕子籽"
+    ],
+    "organ": "果实",
+    "part": "成熟干燥的分果",
+    "discovery": "葛缕子弯成小小的新月，表面的浅棱从头延伸到尾。",
+    "story": "课件把 Caraway 和 Cumin 分开标出。它们同属伞形科，调味时常用干燥的果实。把两者排成一行，弯曲程度和颜色比“像一粒籽”更有辨别力。",
+    "tip": "用手机近拍几粒完整香料，比一比它们的弧度和纵棱。",
+    "related": [
+      "cumin",
+      "fennel"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/caraway.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "tsaoko",
+    "name": "草果",
+    "latin": "Lanxangia tsao-ko",
+    "family": "姜科",
+    "aliases": [
+      "草果仁",
+      "草果子"
+    ],
+    "organ": "果实",
+    "part": "带纵沟的蒴果和成团的种子",
+    "discovery": "一枚草果敲开后，里面有许多挤在一起的种子。",
+    "story": "草果和姜都来自姜科。用姜时常切开地下根茎，用草果时则能看到由花发育来的果壳和内部的种子。只看厨房里的干货，很难想到它们是亲戚。",
+    "tip": "从果柄端顺着纵沟看到果顶，再比较草果和白豆蔻的体形。",
+    "related": [
+      "cardamom",
+      "ginger"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/tsaoko.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "angelica",
+    "name": "白芷",
+    "latin": "Angelica dahurica",
+    "family": "伞形科",
+    "aliases": [
+      "白芷根",
+      "白芷片",
+      "杭白芷"
+    ],
+    "organ": "根",
+    "part": "干燥的根及其切片",
+    "discovery": "白芷片和孜然粒形状相差很大，两种植物却同属伞形科。",
+    "story": "课件将它们列入同一张香料表。白芷取地下的根，孜然收地上的果实。香料是按用途集合起来的一群原料，其中能找到根、茎、叶、花、果实与种子。",
+    "tip": "观察白芷片外围的薄皮和切面纹理，再对照一粒有纵棱的孜然。",
+    "related": [
+      "cumin",
+      "licorice"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/angelica.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "galangal",
+    "name": "良姜",
+    "latin": "Alpinia spp.",
+    "family": "姜科",
+    "aliases": [
+      "高良姜",
+      "大高良姜",
+      "南姜"
+    ],
+    "organ": "茎",
+    "part": "有明显环纹的地下根状茎",
+    "discovery": "同样叫良姜，香料标签上的拉丁名能帮忙区分原料。",
+    "story": "课件的 Alpinia galanga 指大高良姜，市面上还常见高良姜 A. officinarum。两者都利用根状茎。把这些名称留在一起，能提醒我们一个俗名有时涵盖多个物种。",
+    "tip": "观察细长姜段上的环纹和分枝，再对照普通生姜的节间。",
+    "related": [
+      "ginger",
+      "sand-ginger"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/galangal.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "amomum",
+    "name": "阳春砂仁",
+    "latin": "Wurfbainia villosa",
+    "family": "姜科",
+    "aliases": [
+      "砂仁",
+      "阳春砂",
+      "春砂仁"
+    ],
+    "organ": "果实",
+    "part": "成熟果实和其中的种子团",
+    "discovery": "砂仁表面有密密的小突起，剥开后还能看到分隔的种子团。",
+    "story": "课件用旧属名 Amomum 标注阳春砂。它和白豆蔻都利用芳香的果实，干燥后仍可比较果壳的外形和表面纹理。",
+    "tip": "把带壳砂仁与白豆蔻并排，先看轮廓，再放大表面突起。",
+    "related": [
+      "cardamom",
+      "tsaoko"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/amomum.webp",
+    "keywords": [
+      "Amomum villosum"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "sage",
+    "name": "鼠尾草",
+    "latin": "Salvia officinalis",
+    "family": "唇形科",
+    "aliases": [
+      "药用鼠尾草",
+      "洋苏叶",
+      "普通鼠尾草",
+      "食用鼠尾草"
+    ],
+    "organ": "叶",
+    "part": "作为香草使用的叶片",
+    "discovery": "园艺鼠尾草种类很多，香料表中的 Sage 常指灰绿色的这种。",
+    "story": "叶面细毛让整片叶子显得柔和发灰，网状脉纹却很明显。课件把鼠尾草列入咖喱用料的例子，说明一份复合香料也可能有叶片参与。",
+    "tip": "用侧光看一片叶表面的细毛，再跟光滑的罗勒叶比较。",
+    "related": [
+      "basil",
+      "rosemary"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、66",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/sage.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "rosemary",
+    "name": "迷迭香",
+    "latin": "Salvia rosmarinus",
+    "family": "唇形科",
+    "aliases": [
+      "迷迭香叶",
+      "迷迭香草"
+    ],
+    "organ": "叶",
+    "part": "针形的芳香叶和嫩梢",
+    "discovery": "迷迭香看上去像一小段松枝，叶子却两两相对。",
+    "story": "狭长的叶片边缘向背面卷，正面深绿，背面颜色更浅。与阔叶的鼠尾草并排看，会发现叶宽虽差别很大，对生的排列仍能认出来。",
+    "tip": "翻看同一片叶的两面，再沿茎找出每对叶片的起点。",
+    "related": [
+      "sage",
+      "thyme"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/rosemary.webp",
+    "keywords": [
+      "Rosmarinus officinalis"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "sand-ginger",
+    "name": "山奈",
+    "latin": "Kaempferia galanga",
+    "family": "姜科",
+    "aliases": [
+      "沙姜",
+      "山柰",
+      "三奈",
+      "山奈片"
+    ],
+    "organ": "茎",
+    "part": "短而膨大的根状茎",
+    "discovery": "沙姜切成干片后，仍能在边缘看到薄薄的棕色外皮。",
+    "story": "课件的香料总表里写作山奈，五香粉配方里又能见到沙姜这个名字。对照实物，它和生姜都能从地下茎上长出新芽，但形态和气味各有特点。",
+    "tip": "把沙姜和良姜的切片放在一起，比较直径、外皮颜色和断面纹理。",
+    "related": [
+      "galangal",
+      "ginger"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、68",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/sand-ginger.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "long-pepper",
+    "name": "荜拔",
+    "latin": "Piper longum",
+    "family": "胡椒科",
+    "aliases": [
+      "荜茇",
+      "长胡椒",
+      "毕拨",
+      "荜拨"
+    ],
+    "organ": "果实",
+    "part": "许多小果密集组成的果穗",
+    "discovery": "一根荜拔表面的小凸点，来自挤在一起的许多小果。",
+    "story": "同样属于胡椒属，黑胡椒常以一粒粒干果出售，荜拔则保留细长的整条果穗。香料的出售形态恰好能帮助理解果实和果序的区别。",
+    "tip": "沿果穗的长轴看小果如何排列，再找到基部的短柄。",
+    "related": [
+      "black-pepper",
+      "cubeb"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/long-pepper.webp",
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "turmeric",
+    "name": "姜黄",
+    "latin": "Curcuma longa",
+    "family": "姜科",
+    "aliases": [
+      "姜黄根茎",
+      "姜黄粉"
+    ],
+    "organ": "茎",
+    "part": "橙黄色的根状茎",
+    "discovery": "一小块姜黄磨成粉，就能给一锅咖喱添上鲜明的黄调。",
+    "story": "课件把咖喱拆成多种香料。姜黄提供色泽，也贡献香气。看鲜品时，它与生姜都有节和芽，最醒目的差异藏在切开的内部。",
+    "tip": "在白色背景下比较生姜、姜黄和沙姜的切面颜色。",
+    "related": [
+      "ginger",
+      "saffron"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6、65–66",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/turmeric.webp",
+    "keywords": [
+      "咖喱",
+      "黄姜"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "hawthorn",
+    "name": "山楂",
+    "latin": "Crataegus pinnatifida",
+    "family": "蔷薇科",
+    "aliases": [
+      "山里红",
+      "红果",
+      "山楂干",
+      "山楂片",
+      "山楂果"
+    ],
+    "organ": "果实",
+    "part": "成熟的梨果，可切片干燥",
+    "discovery": "糖葫芦上的一颗山楂，在果顶还能看见一圈花留下的痕迹。",
+    "story": "植物分类课把山楂放进蔷薇科，香料表里又出现山楂干。鲜果剖开能看到中央有几个硬核状结构，外面围着酸味明显的果肉。",
+    "tip": "从果柄对面找残留的萼片，再对照苹果底部的凹窝。",
+    "related": [
+      "apple",
+      "pear"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "99–100",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/hawthorn.webp",
+    "topics": [
+      "水果与坚果",
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "香料植物",
+        "pages": "6",
+        "file": "11.第十二讲-香料植物.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cubeb",
+    "name": "尾胡椒",
+    "latin": "Piper cubeba",
+    "family": "胡椒科",
+    "aliases": [
+      "爪哇胡椒",
+      "Cubeb"
+    ],
+    "organ": "果实",
+    "part": "带细长柄状基部的干燥果实",
+    "discovery": "课件英文 Cubeb 指一种拖着小尾巴的胡椒。",
+    "story": "香料表还列了山胡椒。中文商品名里“荜澄茄”也可能指樟科山鸡椒的果实，因此本卡按表中的英文名限定为胡椒科的尾胡椒，查资料时要连同学名一起看。",
+    "tip": "放大一枚果实，看圆粒基部有无明显的细长突起，再对照黑胡椒。",
+    "related": [
+      "black-pepper",
+      "litsea"
+    ],
+    "source": {
+      "title": "香料植物",
+      "pages": "6",
+      "file": "11.第十二讲-香料植物.pdf"
+    },
+    "image": "/images/holiday-watercolor/cubeb.webp",
+    "keywords": [
+      "荜澄茄",
+      "毕澄茄"
+    ],
+    "topics": [
+      "香料与香草"
+    ]
+  },
+  {
+    "id": "horseradish",
+    "name": "辣根",
+    "latin": "Armoracia rusticana",
+    "family": "十字花科",
+    "aliases": [
+      "西洋山葵",
+      "马萝卜",
+      "辣根芥末",
+      "洋山葵"
+    ],
+    "organ": "根",
+    "part": "膨大而辛辣的根",
+    "discovery": "辣根磨碎后冲鼻的气味，和辣椒的灼热感有不同来源。",
+    "story": "切碎组织后，十字花科植物中的硫代葡萄糖苷与酶接触，能生成挥发性的异硫氰酸酯。芥末和萝卜也能用这条线索来解释。",
+    "tip": "对照辣根和辣椒的纵剖图，分别标出根和带种子的果实。",
+    "related": [
+      "mustard",
+      "radish"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "8–9",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/horseradish.webp",
+    "keywords": [
+      "芥末"
+    ],
+    "topics": [
+      "十字花科",
+      "香料与香草"
+    ],
+    "additionalSources": [
+      {
+        "title": "香料植物",
+        "pages": "6",
+        "file": "11.第十二讲-香料植物.pdf"
+      }
+    ]
+  },
+  {
+    "id": "monk-fruit",
+    "name": "罗汉果",
+    "latin": "Siraitia grosvenorii",
+    "family": "葫芦科",
+    "aliases": [
+      "罗汉果干",
+      "拉汗果",
+      "罗汉果茶"
+    ],
+    "organ": "果实",
+    "part": "常以干燥果实利用",
+    "discovery": "一枚罗汉果的甜味，能把课堂从糖带到植物次生代谢。",
+    "story": "课件介绍的罗汉果甜苷属于三萜类糖苷。把它和甘蔗放在一起看，舌头都能感到甜，植物中提供甜味的主要物质却属于不同类别。",
+    "tip": "看干果剖面里一叠叠扁平种子，再到配料表里找“罗汉果甜苷”。",
+    "related": [
+      "sugarcane",
+      "melon"
+    ],
+    "source": {
+      "title": "次生代谢",
+      "pages": "59–62",
+      "file": "14第八讲-次生代谢.pdf"
+    },
+    "image": "/images/holiday-watercolor/monk-fruit.webp",
+    "keywords": [
+      "甜味剂",
+      "罗汉果甜苷"
+    ],
+    "topics": [
+      "饮品与风味"
+    ]
+  },
+  {
+    "id": "ume",
+    "name": "梅",
+    "latin": "Prunus mume",
+    "family": "蔷薇科",
+    "aliases": [
+      "青梅",
+      "梅子",
+      "酸梅",
+      "乌梅",
+      "果梅"
+    ],
+    "organ": "果实",
+    "part": "核果的肉质中果皮",
+    "discovery": "古人调一碗羹时，会用梅子带来酸味。",
+    "story": "梅在分类课里和桃、李一样属于核果。香料课谈早期调味时，又提到梅和盐、醋等原料。把两页课件放在一起看，一枚果实有了形态和饮食史两重身份。",
+    "tip": "观察果实一侧的纵沟和中央的硬核，再与李子比较。",
+    "related": [
+      "plum",
+      "peach"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "99、108",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/ume.webp",
+    "topics": [
+      "水果与坚果"
+    ],
+    "additionalSources": [
+      {
+        "title": "香料植物",
+        "pages": "34",
+        "file": "11.第十二讲-香料植物.pdf"
+      }
+    ]
+  },
+  {
+    "id": "loofah",
+    "name": "丝瓜",
+    "latin": "Luffa spp.",
+    "family": "葫芦科",
+    "aliases": [
+      "棱角丝瓜",
+      "普通丝瓜",
+      "丝瓜络",
+      "胜瓜"
+    ],
+    "organ": "果实",
+    "part": "采收尚未明显纤维化的嫩果",
+    "discovery": "菜篮里的嫩丝瓜和老熟的丝瓜络，是果实发育的两个阶段。",
+    "story": "丝瓜与黄瓜同属葫芦科。幼果组织柔嫩，成熟过程中内部的纤维逐渐发达。干燥后留下的网状骨架，让平时藏在瓜肉里的结构显了形。",
+    "tip": "透过干燥的丝瓜络看纵向纤维，再比对嫩果切面上纤维的位置。",
+    "related": [
+      "cucumber",
+      "winter-melon"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "79–80",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/loofah.webp",
+    "topics": [
+      "瓜类与茄科",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "purple-stem",
+    "name": "紫菜薹",
+    "latin": "Brassica rapa Purpuraria Group",
+    "family": "十字花科",
+    "aliases": [
+      "红菜薹",
+      "洪山菜薹",
+      "紫菜苔",
+      "红菜苔",
+      "红油菜薹"
+    ],
+    "organ": "茎",
+    "part": "抽出的嫩花茎，连同嫩叶和花蕾利用",
+    "discovery": "白菜家族里还有一种菜，专门等它抽薹才收。",
+    "story": "课件讲到长江流域的紫菜薹。和主要收获叶片的小白菜相比，人们更在意它开花前那根伸得长、又够嫩的花茎。枝梢的小黄花仍能看出十字形。",
+    "tip": "沿紫色茎秆从下向上找出叶、花蕾和已经开放的四瓣花。",
+    "related": [
+      "bok-choy",
+      "broccoli"
+    ],
+    "source": {
+      "title": "蔬菜之王十字花科",
+      "pages": "28–31",
+      "file": "7.蔬菜之王十字花科.pdf"
+    },
+    "image": "/images/holiday-watercolor/purple-stem.webp",
+    "topics": [
+      "十字花科",
+      "蔬菜与藻类"
+    ]
+  },
+  {
+    "id": "cowpea",
+    "name": "豇豆",
+    "latin": "Vigna unguiculata",
+    "family": "豆科",
+    "aliases": [
+      "长豇豆",
+      "长豆角",
+      "长豆",
+      "带豆",
+      "豇豆角"
+    ],
+    "organ": "果实",
+    "part": "长豇豆常采收尚嫩的荚果",
+    "discovery": "长长一根豇豆，里面的种子仍沿荚果的一侧排列。",
+    "story": "分类课把豇豆、菜豆和扁豆排在同一页。菜市场里它们都可能被叫作豆角，但同一个荚果结构可以长得细长，也可以变得扁宽。",
+    "tip": "取长短不同的两荚豇豆，沿接缝观察种子的位置与间距。",
+    "related": [
+      "bean",
+      "hyacinth-bean"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "89–90",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/cowpea.webp",
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "mung",
+    "name": "绿豆",
+    "latin": "Vigna radiata",
+    "family": "豆科",
+    "aliases": [
+      "青小豆",
+      "绿豆粒",
+      "绿豆种子"
+    ],
+    "organ": "种子",
+    "part": "成熟种子，萌发后也作豆芽",
+    "discovery": "一粒绿豆变成豆芽时，原来的两片子叶还在。",
+    "story": "绿豆和大豆同属豆科。萌发初期，幼苗还没有展开足够的绿色叶片，子叶里储存的养分就支撑着幼苗生长。豆芽顶端常能看到松脱的绿色种皮。",
+    "tip": "看一把现成的绿豆芽，依次指出种皮、子叶、伸长的下胚轴和根。",
+    "related": [
+      "soybean",
+      "cowpea"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "89–90",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/mung.webp",
+    "keywords": [
+      "绿豆芽"
+    ],
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "hyacinth-bean",
+    "name": "扁豆",
+    "latin": "Lablab purpureus",
+    "family": "豆科",
+    "aliases": [
+      "白扁豆",
+      "紫扁豆",
+      "藊豆",
+      "扁豆角"
+    ],
+    "organ": "果实",
+    "part": "嫩荚果，成熟种子另有利用",
+    "discovery": "扁豆荚扁宽如弯月，顶端还常留着短短的尖。",
+    "story": "课件将扁豆和豇豆、菜豆并列。沿果荚的轮廓看，两条缝线夹住种子所在的空间。与细长的豇豆相比，扁豆把更多空间留在横向。",
+    "tip": "对比扁豆荚和豇豆荚的长宽比例，再看种子在里面鼓起的位置。",
+    "related": [
+      "cowpea",
+      "bean"
+    ],
+    "source": {
+      "title": "植物分类",
+      "pages": "89–90",
+      "file": "4.植物分类-舌尖第四讲.pdf"
+    },
+    "image": "/images/holiday-watercolor/hyacinth-bean.webp",
+    "topics": [
+      "豆类与油料"
+    ]
+  },
+  {
+    "id": "oat",
+    "name": "燕麦",
+    "latin": "Avena sativa",
+    "family": "禾本科",
+    "aliases": [
+      "燕麦片",
+      "燕麦米",
+      "皮燕麦",
+      "裸燕麦"
+    ],
+    "organ": "果实",
+    "part": "去壳的颖果，常压成燕麦片",
+    "discovery": "碗里的扁平燕麦片，来自谷粒加工时的一次压扁。",
+    "story": "课件在小麦与大麦之外还点到了燕麦。它的小穗垂在许多细细的分枝上，和普通小麦紧靠穗轴的排列很不一样。压片之后，整穗的形态就看不出来了。",
+    "tip": "找一片完整的燕麦片，比较它和一粒燕麦米的轮廓及厚度。",
+    "related": [
+      "barley",
+      "wheat"
+    ],
+    "source": {
+      "title": "卡路里之王禾本科",
+      "pages": "50–52、62",
+      "file": "6.卡路里之王禾本科-20261029.pdf"
+    },
+    "image": "/images/holiday-watercolor/oat.webp",
+    "keywords": [
+      "莜麦",
+      "颖果"
+    ],
+    "topics": [
+      "谷物与竹"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[Unit]
+Description=Edible Botany public web application
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=exec
+User=ediblebotany
+Group=ediblebotany
+WorkingDirectory=/opt/edible-botany
+Environment=BOTANY_DATA_DIR=/var/lib/edible-botany
+EnvironmentFile=-/etc/edible-botany/recognition.env
+ExecStart=/opt/edible-botany/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1 --no-server-header --no-access-log
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_UNIX AF_INET6
+ReadWritePaths=/var/lib/edible-botany
+MemoryMax=1200M
+TasksMax=96
+
+[Install]
+WantedBy=multi-user.target

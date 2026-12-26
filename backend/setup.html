@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>图鉴管理 · 食植图鉴</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f5f7f1;color:#1c3328;font:16px/1.65 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    main{max-width:540px;margin:clamp(20px,7vh,88px) auto;padding:0 16px}
+    article{background:white;border:1px solid #d6ddd3;border-radius:24px;overflow:hidden;box-shadow:0 12px 44px #183f3009}
+    header{position:relative;padding:30px 34px;background:#e8f0df;overflow:hidden}
+    header img{position:absolute;right:-10px;bottom:-12%;height:125%;mix-blend-mode:multiply}
+    header div{font-size:14px;letter-spacing:.16em;color:#45614b}
+    h1,h2{margin:0;font-family:"Noto Serif SC","Songti SC",SimSun,serif;color:#183f30}
+    h1{font-size:28px;line-height:1.4;margin-top:6px}
+    h2{font-size:23px}
+    section{padding:26px 34px 28px}
+    p{margin:0 0 20px;color:#536459;font-size:15px}
+    label{display:block;margin-bottom:18px;font-weight:650}
+    input,button,a{font:inherit;width:100%;display:block;padding:11px 14px;border-radius:12px}
+    input{margin-top:6px;border:1px solid #b8c7b9;font-weight:400;color:inherit}
+    input:focus,button:focus-visible,a:focus-visible{outline:3px solid #b67a30;outline-offset:2px}
+    button,a{text-align:center;background:#183f30;color:white;text-decoration:none;border:0;cursor:pointer;font-weight:600}
+    button:hover,a:hover{background:#265f48}
+    [hidden]{display:none!important} .console,.console:hover{display:inline;background:none;color:#205c3c;text-decoration:underline;padding:0;border-radius:0}
+    .note{font-size:13px;margin:-4px 0 17px}
+    .clear{color:#68503e;background:white;margin-top:12px;font-size:14px}
+    .clear:hover{background:#faf4ef}
+    [role=alert]:not(:empty){background:#fff2e7;color:#883916;border-radius:12px;padding:12px;margin-bottom:16px;font-size:14px}
+    .phone{text-align:center;border-top:1px solid #e2e9df;margin-top:22px;padding-top:20px}
+    .phone img{display:block;margin:auto;width:210px;height:210px;image-rendering:pixelated}
+    .phone p{margin-bottom:0;font-size:14px}
+    footer{font-size:13px;line-height:1.8;color:#5d6a60;margin:16px 12px}
+    @media(max-width:480px){section,header{padding:22px}h1{font-size:24px}header img{right:-25px;height:110%}}
+  </style>
+</head>
+<body>
+<main>
+  <article>
+    <header>
+      <img src="/images/broccoli.webp" alt="">
+      <div>食植图鉴</div>
+      <h1>$state</h1>
+    </header>
+    <section>
+      <p>$source</p>
+      <div role="alert">$message</div>
+      <form $form_hidden action="/setup" method="post" autocomplete="off">
+        <label>百炼 API Key<input type="password" name="key" required maxlength="256" autocomplete="new-password" placeholder="粘贴北京地域的密钥" spellcheck="false"></label>
+        <p class="note">只需图鉴管理员设置一次。验证会发送一条简短文字，验证及后续识图可能产生费用。密钥加密保存在本机，不会发给同学。</p>
+        <button type="submit">验证并保存</button>
+      </form>
+      <p></p>
+      <a href="/#/capture">打开拍照识物</a>
+      <div class="phone" $phone_hidden>
+        <strong>手机扫码打开图鉴</strong>
+        <img $qr_src alt="本次访问二维码">
+        <p>请连接同一可信 Wi-Fi。扫码者可使用本机识图额度，请只向同学展示。重启或更换密钥后请重新扫码。</p>
+      </div>
+      <form $ready_hidden action="/setup/clear" method="post">
+        <button class="clear" type="submit">清除本机密钥并断开手机</button>
+      </form>
+    </section>
+  </article>
+  <footer>管理页仅供本机使用。清除密钥不会删除已保存的观察和照片。</footer>
+</main>
+</body>
+</html>
